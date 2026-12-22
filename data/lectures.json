@@ -1,0 +1,66 @@
+[
+  {
+    "id": "img-1",
+    "title": "Lines & Planes of Projection of the Skull",
+    "label": "المحاضرة 1",
+    "section": "مرشحات التصوير",
+    "order": 1,
+    "icon": "📘"
+  },
+  {
+    "id": "img-2",
+    "title": "Skull Radiographic Projections",
+    "label": "المحاضرة 2",
+    "section": "مرشحات التصوير",
+    "order": 2,
+    "icon": "📗"
+  },
+  {
+    "id": "img-3",
+    "title": "Paranasal Sinuses, Face & Nose",
+    "label": "المحاضرة 3",
+    "section": "مرشحات التصوير",
+    "order": 3,
+    "icon": "📙"
+  },
+  {
+    "id": "img-4",
+    "title": "Mandible & TMJ",
+    "label": "المحاضرة 4",
+    "section": "مرشحات التصوير",
+    "order": 4,
+    "icon": "📕"
+  },
+  {
+    "id": "img-5",
+    "title": "Cervical Spine",
+    "label": "المحاضرة 5",
+    "section": "مرشحات التصوير",
+    "order": 5,
+    "icon": "📔"
+  },
+  {
+    "id": "img-6",
+    "title": "Thoracic Spine",
+    "label": "المحاضرة 6",
+    "section": "مرشحات التصوير",
+    "order": 6,
+    "icon": "📓"
+  },
+  {
+    "id": "img-7",
+    "title": "Lumbar Spine",
+    "label": "المحاضرة 7",
+    "section": "مرشحات التصوير",
+    "order": 7,
+    "icon": "📒"
+  },
+  {
+    "id": "img-8",
+    "title": "Sacrum & Coccyx",
+    "label": "المحاضرة 8",
+    "section": "مرشحات التصوير",
+    "order": 8,
+    "icon": "📚"
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "id": "taswir-final",
+  "name": "فاينل التصوير",
+  "platformTitle": "منصة QDU للاختبار التفاعلي",
+  "author": "مقتدى الكناني",
+  "contentVersion": "taswir-final-1",
+  "enrichmentFiles": [
+    "enrichment.json"
+  ]
+}

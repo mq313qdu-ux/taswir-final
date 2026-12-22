@@ -1,0 +1,2668 @@
+[
+  {
+    "id": "img-1-q001",
+    "lectureId": "img-1",
+    "text": "What does MSP stand for, and what does it do to the body?",
+    "options": [
+      "Mid-Sagittal Plane; divides the body into left and right halves",
+      "Mid-Sagittal Plane; divides the body into anterior and posterior halves",
+      "Main Skull Plane; divides the skull into upper and lower parts",
+      "Mid-Spinal Point; marks the center of the spine"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-1-q002",
+    "lectureId": "img-1",
+    "text": "What is the IPL (Inter-Pupillary Line)?",
+    "options": [
+      "A line between the glabella and the EAM",
+      "A line connecting the pupils of the eyes",
+      "A plane dividing the body into right and left halves",
+      "A line between the chin and the EAM"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "img-1-q003",
+    "lectureId": "img-1",
+    "text": "The glabella is:",
+    "options": [
+      "The area between the eyebrows",
+      "The upper depression of the nose",
+      "The midline point between the upper lip and the nose",
+      "The area over the chin (mentum)"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-1-q004",
+    "lectureId": "img-1",
+    "text": "The nasion is:",
+    "options": [
+      "The area between the eyebrows",
+      "The upper depression of the nose",
+      "The area over the chin (mentum)",
+      "The midline point between the upper lip and the nose"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "img-1-q005",
+    "lectureId": "img-1",
+    "text": "The acanthion is:",
+    "options": [
+      "The midline point between the upper lip and the nose",
+      "The area between the eyebrows",
+      "The upper depression of the nose",
+      "The area over the chin (mentum)"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-1-q006",
+    "lectureId": "img-1",
+    "text": "The mental point is:",
+    "options": [
+      "The upper depression of the nose",
+      "The area over the chin (mentum)",
+      "The area between the eyebrows",
+      "The midline point between the upper lip and the nose"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "img-1-q007",
+    "lectureId": "img-1",
+    "text": "What is EAM, and why is it important for all skull lines?",
+    "options": [
+      "External auditory meatus; all skull positioning lines connect facial landmarks to it",
+      "External auditory meatus; it is the centering point for every skull projection",
+      "Eye angle measurement; it measures the angle of the orbit",
+      "Emergency airway management; it is used in trauma only"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-1-q008",
+    "lectureId": "img-1",
+    "text": "The glabello-meatal line (GML) is a line between:",
+    "options": [
+      "The glabella and EAM",
+      "The orbit and EAM",
+      "The acanthion and EAM",
+      "The mental point and EAM"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-1-q009",
+    "lectureId": "img-1",
+    "text": "The orbito-meatal line (OML) is a line between:",
+    "options": [
+      "The glabella and EAM",
+      "The orbit (eye) and EAM",
+      "The acanthion and EAM",
+      "The mental point and EAM"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "img-1-q010",
+    "lectureId": "img-1",
+    "text": "The acanthio-meatal line (AML) is a line between:",
+    "options": [
+      "The acanthion and EAM",
+      "The glabella and EAM",
+      "The orbit and EAM",
+      "The mental point and EAM"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-1-q011",
+    "lectureId": "img-1",
+    "text": "The mento-meatal line (MML) is a line between:",
+    "options": [
+      "The acanthion and EAM",
+      "The mental point and EAM",
+      "The glabella and EAM",
+      "The orbit and EAM"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "img-2-q001",
+    "lectureId": "img-2",
+    "text": "Skull lateral shows a lateral view of the whole skull.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-2-q002",
+    "lectureId": "img-2",
+    "text": "Skull Towne: what is the patient position?",
+    "options": [
+      "OML perpendicular to IR",
+      "OML parallel to IR",
+      "IPL perpendicular to IR",
+      "MML perpendicular to IR"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-2-q003",
+    "lectureId": "img-2",
+    "text": "Skull Towne: how many degrees caudal to the orbito-meatal line is the x-ray directed?",
+    "options": [
+      "15 degrees",
+      "30 degrees",
+      "45 degrees",
+      "10 degrees"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "img-2-q004",
+    "lectureId": "img-2",
+    "text": "Skull Towne: what is the centering point?",
+    "options": [
+      "6 cm above the glabella",
+      "Nasion",
+      "Acanthion",
+      "4 cm above EAM"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-2-q005",
+    "lectureId": "img-2",
+    "text": "Skull Towne: what structure does it show?",
+    "options": [
+      "Skull base",
+      "Posterior skull",
+      "Facial bones",
+      "Lateral view of the whole skull"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "img-2-q006",
+    "lectureId": "img-2",
+    "text": "Skull AP: what is the patient position?",
+    "options": [
+      "OML perpendicular to IR",
+      "OML parallel to IR",
+      "MML perpendicular to IR",
+      "IPL parallel to IR"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-2-q007",
+    "lectureId": "img-2",
+    "text": "Skull AP: what is the direction of the x-ray?",
+    "options": [
+      "Vertical",
+      "Horizontal",
+      "30° caudal",
+      "15° caudal"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-2-q008",
+    "lectureId": "img-2",
+    "text": "Skull AP: what is the centering point?",
+    "options": [
+      "Acanthion",
+      "Nasion",
+      "6 cm above the glabella",
+      "4 cm above EAM"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "img-2-q009",
+    "lectureId": "img-2",
+    "text": "Skull AP: what are the SID, IR size, and exposure?",
+    "options": [
+      "100 cm SID, 24 × 30 cm IR, 75 kVp, 8–10 mAs",
+      "150 cm SID, 18 × 24 cm IR, 60–70 kVp, 10–20 mAs",
+      "100 cm SID, 35 × 43 cm IR, 80–90 kVp, 120–150 mAs",
+      "100 cm SID, 18 × 24 cm IR, 75–80 kVp, 20–25 mAs"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-2-q010",
+    "lectureId": "img-2",
+    "text": "Skull AP shows:",
+    "options": [
+      "AP view of the whole skull",
+      "Posterior skull",
+      "Skull base",
+      "Sinuses only"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-2-q011",
+    "lectureId": "img-2",
+    "text": "Skull SMV: the orbito-meatal line is:",
+    "options": [
+      "Parallel to IR",
+      "Perpendicular to IR",
+      "At 30° to IR",
+      "At 15° to IR"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-2-q012",
+    "lectureId": "img-2",
+    "text": "Skull SMV: what is the direction of the x-ray?",
+    "options": [
+      "Vertical",
+      "Horizontal",
+      "30° caudal",
+      "15° cranial"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "img-2-q013",
+    "lectureId": "img-2",
+    "text": "Skull SMV: what is the centering point?",
+    "options": [
+      "Perpendicular to the OML, midway between the angles of the mandible",
+      "Nasion",
+      "6 cm above the glabella",
+      "Acanthion"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-2-q014",
+    "lectureId": "img-2",
+    "text": "Which skull projection uses 75–80 kVp and 20–25 mAs?",
+    "options": [
+      "SMV",
+      "AP",
+      "Towne",
+      "Lateral"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-2-q015",
+    "lectureId": "img-2",
+    "text": "Skull SMV: what structure does it show?",
+    "options": [
+      "Skull base",
+      "Posterior skull",
+      "Facial bones",
+      "Nasal bone"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-2-q016",
+    "lectureId": "img-2",
+    "text": "Skull lateral: which line is perpendicular to IR?",
+    "options": [
+      "Inter-pupillary line (IPL)",
+      "Orbito-meatal line (OML)",
+      "Mento-meatal line (MML)",
+      "Glabello-meatal line (GML)"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-2-q017",
+    "lectureId": "img-2",
+    "text": "Skull lateral: direction of X-ray?",
+    "options": [
+      "Horizontal",
+      "Vertical",
+      "30° caudal",
+      "15° caudal"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-2-q018",
+    "lectureId": "img-2",
+    "text": "Skull lateral: what is the centering point?",
+    "options": [
+      "6 cm above the glabella",
+      "4 cm above EAM",
+      "Nasion",
+      "5 cm above EAM"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "img-2-q019",
+    "lectureId": "img-2",
+    "text": "Skull lateral: why do we collimate to the outer margins of the skull?",
+    "options": [
+      "To include the whole skull",
+      "To show only the sinuses",
+      "To include the cervical spine",
+      "No reason"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-2-q020",
+    "lectureId": "img-2",
+    "text": "What is the SID for all skull views?",
+    "options": [
+      "150 cm",
+      "100 cm",
+      "180 cm",
+      "60 cm"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "img-2-q021",
+    "lectureId": "img-2",
+    "text": "What is the IR size for the skull AP vs lateral?",
+    "options": [
+      "Both 24 × 30 cm",
+      "AP 18 × 24 cm; lateral 24 × 30 cm",
+      "AP 35 × 43 cm; lateral 24 × 30 cm",
+      "Both 18 × 24 cm"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-2-q022",
+    "lectureId": "img-2",
+    "text": "What is the IR size for the skull Towne and SMV views?",
+    "options": [
+      "24 × 30 cm",
+      "18 × 24 cm",
+      "35 × 43 cm",
+      "10 × 10 cm"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-2-q023",
+    "lectureId": "img-2",
+    "text": "What kVp and mAs are used for the AP skull vs lateral skull?",
+    "options": [
+      "AP 60–70 kVp, 10–20 mAs; lateral 75 kVp, 8–10 mAs",
+      "AP 75 kVp, 8–10 mAs; lateral 60–70 kVp, 10–20 mAs",
+      "Both 75–80 kVp, 20–25 mAs",
+      "Both 80–90 kVp, 120–150 mAs"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "img-2-q024",
+    "lectureId": "img-2",
+    "text": "Which two skull projections use 60–70 kVp and 10–20 mAs?",
+    "options": [
+      "Towne and lateral",
+      "AP and SMV",
+      "AP and Towne",
+      "Lateral and SMV"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-2-q025",
+    "lectureId": "img-2",
+    "text": "Collimation for all skull views (AP, Towne, lateral, SMV):",
+    "options": [
+      "Sinus cavities",
+      "Outer margins of skull",
+      "Mandible",
+      "10 cm²"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "img-3-q001",
+    "lectureId": "img-3",
+    "text": "Nasal bone lateral is taken with the inter-pupillary line perpendicular to IR and a horizontal beam.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-3-q002",
+    "lectureId": "img-3",
+    "text": "The occipito-mental (OM) projection is also called:",
+    "options": [
+      "Waters projection",
+      "Caldwell projection",
+      "Towne view",
+      "Submento-vertex"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-3-q003",
+    "lectureId": "img-3",
+    "text": "Waters projection: patient position?",
+    "options": [
+      "Orbito-meatal line parallel to IR",
+      "Orbito-meatal line perpendicular to IR",
+      "Inter-pupillary line perpendicular to IR",
+      "Mento-meatal line perpendicular to IR"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "img-3-q004",
+    "lectureId": "img-3",
+    "text": "Waters and sinuses lateral: direction of X-ray?",
+    "options": [
+      "15° caudal",
+      "Horizontal",
+      "30° caudal",
+      "Vertical"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "img-3-q005",
+    "lectureId": "img-3",
+    "text": "Waters projection: centering point?",
+    "options": [
+      "Acanthion",
+      "Nasion",
+      "Glabella",
+      "1 cm inferior to nasion"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-3-q006",
+    "lectureId": "img-3",
+    "text": "Which projection uses 75–80 kVp and 20–25 mAs for the sinuses and facial bones?",
+    "options": [
+      "Waters projection",
+      "Caldwell projection",
+      "Sinuses lateral",
+      "Nasal bone lateral"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-3-q007",
+    "lectureId": "img-3",
+    "text": "Which X-ray view best demonstrates the sinuses?",
+    "options": [
+      "Waters view",
+      "Caldwell view",
+      "Lateral skull",
+      "Towne's view"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-3-q008",
+    "lectureId": "img-3",
+    "text": "Sinuses & facial bones lateral: patient position?",
+    "options": [
+      "Inter-pupillary line perpendicular to IR",
+      "Mento-meatal line perpendicular to IR",
+      "Orbito-meatal line perpendicular to IR",
+      "Orbito-meatal line parallel to IR"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-3-q009",
+    "lectureId": "img-3",
+    "text": "Sinuses & facial bones lateral: centering point?",
+    "options": [
+      "Acanthion",
+      "Midway between eye and EAM",
+      "Nasion",
+      "4 cm above EAM"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "img-3-q010",
+    "lectureId": "img-3",
+    "text": "The PA axial projection of the sinuses and facial bones is called:",
+    "options": [
+      "Waters projection",
+      "Caldwell projection",
+      "Towne view",
+      "Lateral oblique"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "img-3-q011",
+    "lectureId": "img-3",
+    "text": "Caldwell projection: patient position?",
+    "options": [
+      "Orbito-meatal line perpendicular to IR",
+      "Mento-meatal line perpendicular to IR",
+      "Orbito-meatal line parallel to IR",
+      "Inter-pupillary line perpendicular to IR"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-3-q012",
+    "lectureId": "img-3",
+    "text": "Caldwell projection: direction of X-ray?",
+    "options": [
+      "15° caudal",
+      "30° caudal",
+      "Horizontal",
+      "30° cephalad"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-3-q013",
+    "lectureId": "img-3",
+    "text": "Caldwell projection: centering point?",
+    "options": [
+      "Acanthion",
+      "Midway between eye and EAM",
+      "6 cm above the glabella",
+      "Nasion"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "img-3-q014",
+    "lectureId": "img-3",
+    "text": "Which two projections use 70–80 kVp and 20–25 mAs for the sinuses and facial bones?",
+    "options": [
+      "Sinuses lateral and Caldwell",
+      "Waters and Caldwell",
+      "Waters and nasal bone lateral",
+      "Nasal bone lateral and sinuses lateral"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-3-q015",
+    "lectureId": "img-3",
+    "text": "SID and IR size for sinuses, facial bones, and nasal bone projections:",
+    "options": [
+      "150 cm; 24 × 30 cm",
+      "100 cm; 18 × 24 cm",
+      "100 cm; 35 × 43 cm",
+      "180 cm; 10 × 10 cm"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "img-3-q016",
+    "lectureId": "img-3",
+    "text": "Collimation for Waters, sinuses lateral, and Caldwell projections:",
+    "options": [
+      "Sinus cavities",
+      "Outer margins of skull",
+      "Mandible",
+      "Area of interest"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-3-q017",
+    "lectureId": "img-3",
+    "text": "Waters, sinuses lateral, and Caldwell projections show:",
+    "options": [
+      "Skull base",
+      "Sinuses and facial bones",
+      "Posterior skull",
+      "Nasal bone only"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "img-3-q018",
+    "lectureId": "img-3",
+    "text": "Nasal bone lateral: centering point?",
+    "options": [
+      "1 cm inferior to nasion",
+      "Nasion",
+      "Acanthion",
+      "Midway between eye and EAM"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-3-q019",
+    "lectureId": "img-3",
+    "text": "Patient with nasal trauma, the best mAs for the projection you will perform is:",
+    "options": [
+      "20–25",
+      "5–10",
+      "30–35",
+      "60–70"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "img-3-q020",
+    "lectureId": "img-3",
+    "text": "Collimation for nasal bone lateral:",
+    "options": [
+      "5 cm of the nasal bones on all sides",
+      "Sinus cavities",
+      "Outer margins of skull",
+      "10 cm²"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-4-q001",
+    "lectureId": "img-4",
+    "text": "PA mandible reduces eye dose compared to AP.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-4-q002",
+    "lectureId": "img-4",
+    "text": "Mandible lateral oblique shows the whole mandible from the TMJ to the symphysis menti.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-4-q003",
+    "lectureId": "img-4",
+    "text": "TMJ lateral is taken with the orbito-meatal line perpendicular to IR.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "img-4-q004",
+    "lectureId": "img-4",
+    "text": "What is the radiographic baseline for mandible?",
+    "options": [
+      "Infra-orbitomeatal line",
+      "Canthus of eye to EAM",
+      "Nose to chin",
+      "Glabella to occiput"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "img-4-q005",
+    "lectureId": "img-4",
+    "text": "Mandible PA: direction of X-ray?",
+    "options": [
+      "Horizontal",
+      "Vertical with 30° cephalad",
+      "30° caudal",
+      "15° caudal"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-4-q006",
+    "lectureId": "img-4",
+    "text": "What is the centering point for the PA mandible?",
+    "options": [
+      "Nasion",
+      "Midline of the patient at the height of the mid-ramus",
+      "6 cm above the glabella",
+      "Center of the open mouth"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "img-4-q007",
+    "lectureId": "img-4",
+    "text": "Exposure for mandible PA:",
+    "options": [
+      "70–80 kVp, 20–25 mAs",
+      "65 kVp, 16 mAs",
+      "70–80 kVp, 16 mAs",
+      "60–70 kVp, 5–10 mAs"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-4-q008",
+    "lectureId": "img-4",
+    "text": "Mandible PA shows:",
+    "options": [
+      "The whole mandible from the TMJ to the symphysis menti",
+      "TMJ only",
+      "Skull base",
+      "Nasal bone"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-4-q009",
+    "lectureId": "img-4",
+    "text": "SID and IR size for mandible PA, lateral oblique, and TMJ lateral:",
+    "options": [
+      "100 cm; 18 × 24 cm",
+      "150 cm; 24 × 30 cm",
+      "100 cm; 35 × 43 cm",
+      "180 cm; 10 × 10 cm"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-4-q010",
+    "lectureId": "img-4",
+    "text": "Collimation for mandible PA and lateral oblique:",
+    "options": [
+      "Outer margins of skull",
+      "10 cm²",
+      "Sinus cavities",
+      "Mandible"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "img-4-q011",
+    "lectureId": "img-4",
+    "text": "Cranial and caudal mean:",
+    "options": [
+      "Cranial: toward the head; Caudal: toward the feet",
+      "Cranial: toward the feet; Caudal: toward the head",
+      "Both mean toward the head",
+      "Both mean toward the left side"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-4-q012",
+    "lectureId": "img-4",
+    "text": "What does \"axiolateral oblique\" mean?",
+    "options": [
+      "A lateral oblique position with the central ray angled along the long axis (30° cranial)",
+      "A straight lateral position with a horizontal beam",
+      "A PA position with no angulation",
+      "An axial view of the skull base"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-4-q013",
+    "lectureId": "img-4",
+    "text": "Mandible lateral oblique: patient position?",
+    "options": [
+      "Orbito-meatal line parallel to IR",
+      "Orbito-meatal line perpendicular to IR",
+      "Mento-meatal line perpendicular to IR",
+      "Inter-pupillary line perpendicular to IR"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "img-4-q014",
+    "lectureId": "img-4",
+    "text": "Mandible lateral oblique: direction of X-ray?",
+    "options": [
+      "Vertical with 30° cephalad angulation",
+      "30° caudal",
+      "Horizontal",
+      "15° caudal"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-4-q015",
+    "lectureId": "img-4",
+    "text": "Mandible lateral oblique: centering point?",
+    "options": [
+      "5 cm below the angle of the mandible remote from the cassette",
+      "Angle of mandible",
+      "5 cm above EAM",
+      "Nasion"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-4-q016",
+    "lectureId": "img-4",
+    "text": "Which projection uses 65 kVp and 16 mAs?",
+    "options": [
+      "Mandible lateral oblique",
+      "Mandible PA",
+      "TMJ lateral",
+      "Waters projection"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-4-q017",
+    "lectureId": "img-4",
+    "text": "In the mandible lateral oblique, which structures must not overlap the angle of mandible (gonion)?",
+    "options": [
+      "Cervical spine",
+      "Maxillary sinus",
+      "Hyoid bone",
+      "Both cervical spine and hyoid bone"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "img-4-q018",
+    "lectureId": "img-4",
+    "text": "What are the indications for the lateral oblique mandible?",
+    "options": [
+      "Fractures of the ramus, body, or condyle, and pathology such as cysts or tumors",
+      "Sinusitis only",
+      "Cervical spine fractures",
+      "Skull base fractures only"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-4-q019",
+    "lectureId": "img-4",
+    "text": "What is the best view for a condylar head fracture?",
+    "options": [
+      "Towne (AP axial) view",
+      "Waters (occipito-mental) view",
+      "Lateral nasal bone view",
+      "AP open-mouth cervical spine view"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-4-q020",
+    "lectureId": "img-4",
+    "text": "TMJ lateral: direction of X-ray?",
+    "options": [
+      "30° cephalad",
+      "30° caudal",
+      "15° caudal",
+      "Vertical"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "img-4-q021",
+    "lectureId": "img-4",
+    "text": "TMJ lateral: centering point?",
+    "options": [
+      "5 cm above EAM",
+      "4 cm above EAM",
+      "1 cm inferior to nasion",
+      "Angle of mandible"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-4-q022",
+    "lectureId": "img-4",
+    "text": "What is EAM?",
+    "options": [
+      "External Auditory Meatus",
+      "Emergency Airway Management",
+      "Eye Angle Measurement",
+      "Extra Articular Mandible"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-4-q023",
+    "lectureId": "img-4",
+    "text": "Which projection uses 70–80 kVp and 16 mAs?",
+    "options": [
+      "TMJ lateral",
+      "Mandible PA",
+      "Mandible lateral oblique",
+      "Nasal bone lateral"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-4-q024",
+    "lectureId": "img-4",
+    "text": "Collimation for TMJ lateral:",
+    "options": [
+      "10 cm²",
+      "Outer margins of skull",
+      "Mandible",
+      "Sinus cavities"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-4-q025",
+    "lectureId": "img-4",
+    "text": "TMJ lateral shows:",
+    "options": [
+      "Skull base",
+      "TMJ with the mouth closed only",
+      "TMJ when the mouth is opened and closed",
+      "Whole mandible"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "img-4-q026",
+    "lectureId": "img-4",
+    "text": "TMJ lateral (open and closed mouth) helps to evaluate:",
+    "options": [
+      "Dislocation",
+      "Appendicitis",
+      "Hip fracture",
+      "Kidney stone"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-5-q001",
+    "lectureId": "img-5",
+    "text": "The cassette size for the cervical spine is larger than for the skull.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "img-5-q002",
+    "lectureId": "img-5",
+    "text": "AP open-mouth and AP axial C3–C7 use a horizontal beam.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "img-5-q003",
+    "lectureId": "img-5",
+    "text": "In cervical lateral views, the soft tissue of the neck should be included.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-5-q004",
+    "lectureId": "img-5",
+    "text": "Cervical lateral supine (trauma view) is centered at the thyroid cartilage.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-5-q005",
+    "lectureId": "img-5",
+    "text": "How many cervical, thoracic, and lumbar vertebrae are there?",
+    "options": [
+      "7 cervical, 12 thoracic, 5 lumbar",
+      "5 cervical, 12 thoracic, 7 lumbar",
+      "7 cervical, 10 thoracic, 5 lumbar",
+      "8 cervical, 12 thoracic, 4 lumbar"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-5-q006",
+    "lectureId": "img-5",
+    "text": "C1, C2, and the odontoid process:",
+    "options": [
+      "C1 is the atlas; C2 is the axis, which contains the odontoid process",
+      "C1 is the axis; C2 is the atlas, which contains the odontoid process",
+      "C1 is the atlas and contains the odontoid process",
+      "C1 and C2 are both called the occiput"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-5-q007",
+    "lectureId": "img-5",
+    "text": "SID for cervical AP views vs lateral and oblique views:",
+    "options": [
+      "100 cm vs 150 cm",
+      "150 cm vs 100 cm",
+      "100 cm for all",
+      "180 cm for all"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-5-q008",
+    "lectureId": "img-5",
+    "text": "AP open-mouth (C1–C2): patient position?",
+    "options": [
+      "Supine, with a line from the upper incisors to the mastoid process perpendicular to IR",
+      "Erect, with MSP rotated 45°",
+      "Supine, with OML parallel to IR",
+      "Prone, with IPL perpendicular to IR"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-5-q009",
+    "lectureId": "img-5",
+    "text": "What are the centering point and collimation for the AP C1–C2 open-mouth view?",
+    "options": [
+      "Center of the open mouth; 10 × 10 cm",
+      "Thyroid cartilage; whole cervical spine",
+      "Nasion; outer margins of the skull",
+      "Below the thyroid cartilage; 18 × 24 cm"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-5-q010",
+    "lectureId": "img-5",
+    "text": "Which cervical projection uses 70–75 kVp and 8–12 mAs?",
+    "options": [
+      "Posterior oblique",
+      "Swimmer's view",
+      "Lateral erect",
+      "AP open-mouth (C1–C2)"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "img-5-q011",
+    "lectureId": "img-5",
+    "text": "AP open-mouth must demonstrate clearly:",
+    "options": [
+      "The joint between C1 and C2",
+      "C3 down to the cervicothoracic junction",
+      "Intervertebral foramina",
+      "Soft tissue of the neck only"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-5-q012",
+    "lectureId": "img-5",
+    "text": "AP axial C3–C7: patient position?",
+    "options": [
+      "Supine or erect, with the lower part of the jaw cleared from the upper cervical vertebra",
+      "Erect, holding a weight in each hand",
+      "Supine, with the arm folded over the head",
+      "Erect, with MSP rotated 45°"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-5-q013",
+    "lectureId": "img-5",
+    "text": "What are the centering point and angulation for the AP C3–C7 view?",
+    "options": [
+      "Below the thyroid cartilage; 5–15° cranial",
+      "Center of the open mouth; vertical",
+      "Thyroid cartilage; 30° caudal",
+      "Middle of the neck; 15° caudal"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-5-q014",
+    "lectureId": "img-5",
+    "text": "Which two cervical projections use 65–75 kVp and 8–12 mAs?",
+    "options": [
+      "AP axial C3–C7 and lateral supine (trauma)",
+      "AP open-mouth and swimmer's",
+      "Lateral erect and posterior oblique",
+      "Swimmer's and lateral erect"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-5-q015",
+    "lectureId": "img-5",
+    "text": "AP axial (C3–C7) shows:",
+    "options": [
+      "AP view of C3 down to the cervicothoracic junction",
+      "The joint between C1 and C2",
+      "Intervertebral foramina",
+      "Skull base"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-5-q016",
+    "lectureId": "img-5",
+    "text": "Cervical lateral erect: patient position?",
+    "options": [
+      "Erect, with MSP parallel to IR and shoulders depressed",
+      "Supine, with MSP perpendicular to IR",
+      "Erect, with MSP rotated 45°",
+      "Prone, with the arms raised"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-5-q017",
+    "lectureId": "img-5",
+    "text": "Why do we ask the patient to hold weights in the lateral erect cervical spine?",
+    "options": [
+      "To keep the patient from moving the head",
+      "To depress the shoulders so the lower cervical vertebrae are demonstrated",
+      "To raise the shoulders above the neck",
+      "To reduce the exposure"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "img-5-q018",
+    "lectureId": "img-5",
+    "text": "Which vertebrae may be hidden by elevated shoulders in lateral erect?",
+    "options": [
+      "C1 and C2",
+      "C6 and C7",
+      "C3 and C4",
+      "C2 and C3"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "img-5-q019",
+    "lectureId": "img-5",
+    "text": "Direction of X-ray for cervical lateral erect, trauma, and swimmer's views:",
+    "options": [
+      "Vertical",
+      "Horizontal",
+      "30° caudal",
+      "15° cephalad"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "img-5-q020",
+    "lectureId": "img-5",
+    "text": "Cervical lateral erect: centering point?",
+    "options": [
+      "Middle of the neck",
+      "Below the thyroid cartilage",
+      "Center of open mouth",
+      "Thyroid cartilage"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "img-5-q021",
+    "lectureId": "img-5",
+    "text": "Which cervical projection uses 50–75 kVp and 20–40 mAs?",
+    "options": [
+      "Lateral erect",
+      "Swimmer's view",
+      "AP open-mouth",
+      "Posterior oblique"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-5-q022",
+    "lectureId": "img-5",
+    "text": "Why is the SID for the cervical lateral 150 cm, not 100 cm?",
+    "options": [
+      "To increase the radiation dose",
+      "To reduce magnification caused by the increased object–image distance (shoulders)",
+      "Because the tube cannot reach 100 cm",
+      "No reason"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "img-5-q023",
+    "lectureId": "img-5",
+    "text": "IR size for cervical AP, lateral erect, and oblique views vs trauma and swimmer's views:",
+    "options": [
+      "18 × 24 cm vs 24 × 30 cm",
+      "24 × 30 cm vs 18 × 24 cm",
+      "35 × 43 cm for all",
+      "10 × 10 cm for all"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-5-q024",
+    "lectureId": "img-5",
+    "text": "When is the lateral supine (trauma) view used?",
+    "options": [
+      "When the trauma patient cannot stand or move safely",
+      "When the patient can stand",
+      "To show C1–C2 through the mouth",
+      "No reason"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-5-q025",
+    "lectureId": "img-5",
+    "text": "Unsafe neck movement in suspected cervical fracture can cause:",
+    "options": [
+      "Spinal cord injury",
+      "Foraminal widening",
+      "Geometric magnification",
+      "No effect"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-5-q026",
+    "lectureId": "img-5",
+    "text": "Exposure for cervical lateral supine (trauma view):",
+    "options": [
+      "65–75 kVp, 8–12 mAs",
+      "80–90 kVp, 120–150 mAs",
+      "50–75 kVp, 20–40 mAs",
+      "80 kVp, 30–40 mAs"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-5-q027",
+    "lectureId": "img-5",
+    "text": "Which comparison of patient position is correct?",
+    "options": [
+      "Trauma: supine with depressed shoulders; Swimmer's: supine with the arm nearest the IR folded over the head",
+      "Trauma: erect holding weights; Swimmer's: supine with both arms down",
+      "Trauma: prone; Swimmer's: erect with MSP rotated 45°",
+      "Both are erect with the arms raised"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-5-q028",
+    "lectureId": "img-5",
+    "text": "Swimmer's view: centering point?",
+    "options": [
+      "Above shoulder remote from cassette",
+      "Thyroid cartilage",
+      "Center of open mouth",
+      "Below the thyroid cartilage"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-5-q029",
+    "lectureId": "img-5",
+    "text": "What is the exposure for the swimmer's view, and why is it high?",
+    "options": [
+      "80–90 kVp and 120–150 mAs, because the beam passes through the shoulders",
+      "50–75 kVp and 20–40 mAs, because the neck is thin",
+      "65–75 kVp and 8–12 mAs, because it is a trauma view",
+      "120–150 kVp and 80–90 mAs, because of the long SID"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-5-q030",
+    "lectureId": "img-5",
+    "text": "Which view shows the intervertebral foramina, and what rotation is used?",
+    "options": [
+      "Lateral erect; no rotation",
+      "Posterior oblique (RPO/LPO); MSP rotated 45°",
+      "AP open-mouth; MSP rotated 15°",
+      "Swimmer's view; MSP rotated 90°"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "img-5-q031",
+    "lectureId": "img-5",
+    "text": "Cervical posterior oblique: direction of X-ray?",
+    "options": [
+      "30° caudal",
+      "Vertical with 5–15° cephalad",
+      "Horizontal, no angle",
+      "Horizontal, angulated 15° cephalad"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "img-5-q032",
+    "lectureId": "img-5",
+    "text": "Cervical posterior oblique: centering point?",
+    "options": [
+      "Middle of the neck",
+      "Thyroid cartilage",
+      "Center of open mouth",
+      "Above shoulder remote from cassette"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-5-q033",
+    "lectureId": "img-5",
+    "text": "Exposure for cervical posterior oblique:",
+    "options": [
+      "65–75 kVp, 12–16 mAs",
+      "50–75 kVp, 20–40 mAs",
+      "80–90 kVp, 120–150 mAs",
+      "70–75 kVp, 8–12 mAs"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-5-q034",
+    "lectureId": "img-5",
+    "text": "Collimation for cervical AP axial, lateral, and oblique views:",
+    "options": [
+      "Open mouth only",
+      "The whole cervical spine",
+      "Outer margins of skull",
+      "Area of interest"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "img-6-q001",
+    "lectureId": "img-6",
+    "text": "Thoracic spine AP requires 72 inches SID to reduce magnification.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "img-6-q002",
+    "lectureId": "img-6",
+    "text": "In thoracic AP, pedicles must be equidistant from the spinous process.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-6-q003",
+    "lectureId": "img-6",
+    "text": "Disc height is well demonstrated in the thoracic AP projection.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "img-6-q004",
+    "lectureId": "img-6",
+    "text": "Thoracic spine lateral is done in true lateral with arms at sides.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "img-6-q005",
+    "lectureId": "img-6",
+    "text": "Thoracic spine lateral - patient arms should be raised overhead (at 90° to the body).",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-6-q006",
+    "lectureId": "img-6",
+    "text": "In thoracic lateral, the upper 2–3 vertebrae may not be demonstrated.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-6-q007",
+    "lectureId": "img-6",
+    "text": "Thoracic spine oblique is routine.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "img-6-q008",
+    "lectureId": "img-6",
+    "text": "Thoracic spine AP: patient position?",
+    "options": [
+      "Lateral with MSP parallel to the table",
+      "Supine with MSP perpendicular to the table",
+      "Erect with MSP rotated 45°",
+      "Prone with arms raised"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "img-6-q009",
+    "lectureId": "img-6",
+    "text": "Thoracic spine AP and lateral: direction of X-ray?",
+    "options": [
+      "Horizontal",
+      "Vertical",
+      "15° cephalad",
+      "10° caudal"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "img-6-q010",
+    "lectureId": "img-6",
+    "text": "Thoracic spine AP: centering point?",
+    "options": [
+      "2.5 cm below sternal angle",
+      "Below the inferior angle of the scapula",
+      "Thyroid cartilage",
+      "Lower costal margin"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-6-q011",
+    "lectureId": "img-6",
+    "text": "Exposure for thoracic spine AP:",
+    "options": [
+      "70–80 kVp, 25–40 mAs",
+      "80–100 kVp, 40–80 mAs",
+      "50–75 kVp, 20–40 mAs",
+      "80 kVp, 15 mAs"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-6-q012",
+    "lectureId": "img-6",
+    "text": "IR size and collimation for thoracic spine AP and lateral:",
+    "options": [
+      "35 × 43 cm; the whole thoracic spine",
+      "18 × 24 cm; the whole cervical spine",
+      "24 × 30 cm; area of interest",
+      "10 × 10 cm; open mouth"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-6-q013",
+    "lectureId": "img-6",
+    "text": "In thoracic AP and lateral, top of cassette should be:",
+    "options": [
+      "1.5–2 inch above shoulder",
+      "At T1 level",
+      "At C7",
+      "At level of jugular notch"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-6-q014",
+    "lectureId": "img-6",
+    "text": "Thoracic spine AP image should include vertebrae from:",
+    "options": [
+      "C3 to cervicothoracic junction",
+      "T12 to sacro-iliac joints",
+      "C7 to L1",
+      "T1 to T12 only"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "img-6-q015",
+    "lectureId": "img-6",
+    "text": "AP thoracic spine demonstrates:",
+    "options": [
+      "Pedicles, spinous process in midline",
+      "Only spinous process",
+      "Only transverse process",
+      "Ribs only"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-6-q016",
+    "lectureId": "img-6",
+    "text": "On thoracic AP, unequal distances between the pedicles and the spinous process may indicate:",
+    "options": [
+      "Rotation or scoliosis",
+      "Compression fracture",
+      "Spondylolysis",
+      "Normal finding"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-6-q017",
+    "lectureId": "img-6",
+    "text": "Thoracic spine lateral: centering point?",
+    "options": [
+      "2.5 cm below sternal angle",
+      "Thyroid cartilage",
+      "Lower costal margin",
+      "Below the inferior angle of the scapula"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "img-6-q018",
+    "lectureId": "img-6",
+    "text": "Which projection uses 80–100 kVp and 40–80 mAs?",
+    "options": [
+      "Thoracic spine lateral",
+      "Thoracic spine AP",
+      "Lumbar spine AP",
+      "Cervical lateral erect"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-6-q019",
+    "lectureId": "img-6",
+    "text": "Why lateral direction for the thoracic spine?",
+    "options": [
+      "To show the Scottie dog",
+      "Because AP cannot show alignment",
+      "To show the pedicles (owl eyes)",
+      "No reason"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "img-6-q020",
+    "lectureId": "img-6",
+    "text": "Thoracic lateral shows the 3 columns:",
+    "options": [
+      "Anterior vertebral border, posterior border, and spinous line",
+      "Pedicles, transverse processes, and ribs",
+      "Body, ramus, and condyle",
+      "Lamina, pedicle, and sacrum"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-6-q021",
+    "lectureId": "img-6",
+    "text": "Thoracic lateral also shows:",
+    "options": [
+      "Intervertebral disc spaces and thoracic kyphosis angle",
+      "Pedicles (owl eyes) only",
+      "Scottie dog appearance",
+      "Sacro-iliac joints"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-6-q022",
+    "lectureId": "img-6",
+    "text": "In lateral thoracic spine, intervertebral disc spaces are not open because:",
+    "options": [
+      "Spine is curved",
+      "Patient rotated",
+      "CR not angled",
+      "All thoracic discs are angled"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-6-q023",
+    "lectureId": "img-6",
+    "text": "Compression fracture, very common in the thoracic spine, is only visible on:",
+    "options": [
+      "Lateral projection",
+      "AP projection",
+      "Oblique projection",
+      "None of them"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-6-q024",
+    "lectureId": "img-6",
+    "text": "To reduce magnification, we should:",
+    "options": [
+      "Increase SID and decrease OID",
+      "Decrease SID and increase OID",
+      "Increase OID only",
+      "No reason"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-6-q025",
+    "lectureId": "img-6",
+    "text": "To obtain the best (sharpest, true-size) radiographic image, we should:",
+    "options": [
+      "Reduce magnification",
+      "Increase magnification",
+      "Increase OID",
+      "Decrease SID"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-6-q026",
+    "lectureId": "img-6",
+    "text": "Vertical beam direction: tube position and beam direction?",
+    "options": [
+      "On the side of the patient; sideways",
+      "Above or below the patient; upward or downward",
+      "Behind the patient; forward",
+      "Below the table only; sideways"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "img-6-q027",
+    "lectureId": "img-6",
+    "text": "Vertical beam orientation is:",
+    "options": [
+      "45° to the floor",
+      "Parallel to the floor",
+      "Perpendicular to the floor (90° to the horizontal table)",
+      "Parallel to the table"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "img-6-q028",
+    "lectureId": "img-6",
+    "text": "Horizontal beam direction: tube position and beam orientation?",
+    "options": [
+      "Below the patient; upward",
+      "Above the patient; perpendicular to the floor",
+      "On the side of the patient; parallel to the floor",
+      "Above or below the patient; downward"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "img-6-q029",
+    "lectureId": "img-6",
+    "text": "Which is an example of horizontal beam direction?",
+    "options": [
+      "Thoracic spine AP, patient supine",
+      "Thoracic spine lateral erect",
+      "Lumbar spine AP",
+      "Sacrum AP"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "img-7-q001",
+    "lectureId": "img-7",
+    "text": "L5 is the largest movable vertebra.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-7-q002",
+    "lectureId": "img-7",
+    "text": "The sacral vertebrae are fused and immovable.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-7-q003",
+    "lectureId": "img-7",
+    "text": "Lumbar spine AP exposure is made on deep inspiration.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "img-7-q004",
+    "lectureId": "img-7",
+    "text": "SID for lumbar spine projections is 100 cm.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-7-q005",
+    "lectureId": "img-7",
+    "text": "Lumbar spine AP, lateral, and oblique all use a vertical beam.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-7-q006",
+    "lectureId": "img-7",
+    "text": "Gonadal shielding should be used in lumbar spine without obscuring anatomy.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-7-q007",
+    "lectureId": "img-7",
+    "text": "Collimation can be reduced in lumbar spine to reduce dose.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-7-q008",
+    "lectureId": "img-7",
+    "text": "Lumbar spine lateral should include from T12 down to the sacro-iliac joints.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-7-q009",
+    "lectureId": "img-7",
+    "text": "In lateral lumbar spine, both psoas shadows should be visible.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "img-7-q010",
+    "lectureId": "img-7",
+    "text": "Lumbar oblique exposure is 70–80 kVp and 60–80 mAs, the same as the lumbar lateral.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-7-q011",
+    "lectureId": "img-7",
+    "text": "In lumbar oblique, the side closer to the film shows the facet joints.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-7-q012",
+    "lectureId": "img-7",
+    "text": "After a pars fracture, the vertebra can slip forward, causing spondylolisthesis.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-7-q013",
+    "lectureId": "img-7",
+    "text": "L5-S1 AP spot view is done with 30° cephalad for female.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "img-7-q014",
+    "lectureId": "img-7",
+    "text": "Lumbar spine AP: patient position?",
+    "options": [
+      "Supine with MSP perpendicular to the table, hips and knees flexed",
+      "Lateral with MSP parallel to the table",
+      "Erect with MSP rotated 45°",
+      "Prone with legs straight"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-7-q015",
+    "lectureId": "img-7",
+    "text": "Lumbar spine AP: centering point?",
+    "options": [
+      "Midline at the level of the lower costal margin",
+      "2.5 cm below sternal angle",
+      "5 cm above symphysis pubis",
+      "Below the inferior angle of the scapula"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-7-q016",
+    "lectureId": "img-7",
+    "text": "Which projection uses 70–80 kVp and 40–60 mAs?",
+    "options": [
+      "Lumbar spine lateral",
+      "Lumbar spine AP",
+      "Lumbar spine oblique",
+      "Thoracic spine lateral"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "img-7-q017",
+    "lectureId": "img-7",
+    "text": "Lumbar spine IR size 35 × 43 cm equals:",
+    "options": [
+      "24 × 30 inch",
+      "10 × 12 inch",
+      "8 × 10 inch",
+      "17 × 14 inch"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "img-7-q018",
+    "lectureId": "img-7",
+    "text": "The collimation for lumbar spine AP should be:",
+    "options": [
+      "Include T10 to sacrum",
+      "Include T12 to sacrum",
+      "Include last thoracic vertebra to sacrum",
+      "Include whole spine"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "img-7-q019",
+    "lectureId": "img-7",
+    "text": "What appears on AP lumbar X-rays?",
+    "options": [
+      "L1–L5 bodies stacked, pedicles, transverse and spinous processes, disc spaces, SI joints and sacrum",
+      "Scottie dog appearance only",
+      "Intervertebral foramina only",
+      "Skull base"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-7-q020",
+    "lectureId": "img-7",
+    "text": "On AP lumbar, symmetrical pedicles (eyes) mean:",
+    "options": [
+      "Scoliosis",
+      "Normal",
+      "Fracture",
+      "Spondylolysis"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "img-7-q021",
+    "lectureId": "img-7",
+    "text": "Psoas margins are best visible on:",
+    "options": [
+      "AP lumbar",
+      "Lateral lumbar",
+      "Oblique lumbar",
+      "Lateral thoracic"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-7-q022",
+    "lectureId": "img-7",
+    "text": "Lumbar spine lateral: patient position?",
+    "options": [
+      "Supine with MSP perpendicular to the table",
+      "Lateral with MSP parallel to the table, arms raised, hips and knees flexed",
+      "Supine with 45° rotation",
+      "Erect holding weights"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "img-7-q023",
+    "lectureId": "img-7",
+    "text": "Lumbar spine lateral: centering point?",
+    "options": [
+      "At the level of costal margin",
+      "10 cm posterior to ASIS",
+      "Below the inferior angle of the scapula",
+      "5 cm above symphysis pubis"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-7-q024",
+    "lectureId": "img-7",
+    "text": "Exposure for lumbar spine lateral:",
+    "options": [
+      "70–80 kVp, 60–80 mAs",
+      "70–80 kVp, 40–60 mAs",
+      "80–100 kVp, 40–80 mAs",
+      "80 kVp, 15 mAs"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-7-q025",
+    "lectureId": "img-7",
+    "text": "Why is lumbar lateral important?",
+    "options": [
+      "Only view that shows front-back depth, lordosis and slippage",
+      "Shows the Scottie dog",
+      "Shows the pars fracture",
+      "No reason"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-7-q026",
+    "lectureId": "img-7",
+    "text": "What appears on lumbar lateral?",
+    "options": [
+      "L1–L5 in profile, disc spaces and height, lordosis, intervertebral foramen, L5/S1 junction",
+      "Pedicles (eyes) only",
+      "SI joints only",
+      "Scottie dog only"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-7-q027",
+    "lectureId": "img-7",
+    "text": "Besides spondylolisthesis, lumbar lateral detects:",
+    "options": [
+      "Compression/wedge fracture, disc degeneration, and loss of lordosis",
+      "Pars fracture only",
+      "Sinusitis",
+      "Condylar fracture"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-7-q028",
+    "lectureId": "img-7",
+    "text": "Spondylolisthesis is best evaluated in:",
+    "options": [
+      "AP thoracic",
+      "Lateral lumbar + L5-S1 spot",
+      "Oblique thoracic",
+      "AP lumbar only"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "img-7-q029",
+    "lectureId": "img-7",
+    "text": "AP axial L5–S1: CR angle for males vs females:",
+    "options": [
+      "30° cephalad vs 35° cephalad",
+      "35° cephalad vs 30° cephalad",
+      "15° cephalad vs 10° caudal",
+      "30° caudal for both"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-7-q030",
+    "lectureId": "img-7",
+    "text": "L5-S1 lateral spot, the CR is angled:",
+    "options": [
+      "5° caudal",
+      "5–8° cephalad",
+      "20° cephalad",
+      "Perpendicular"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "img-7-q031",
+    "lectureId": "img-7",
+    "text": "For hypersthenic patient in lumbar spine, you need:",
+    "options": [
+      "More cephalad angle",
+      "More caudal angle",
+      "No change",
+      "Increase SID"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-7-q032",
+    "lectureId": "img-7",
+    "text": "Lumbar spine oblique: patient position?",
+    "options": [
+      "Supine with 45 degrees rotation to the right or left side, hips and knees flexed",
+      "Lateral with MSP parallel to the table",
+      "Erect with MSP rotated 15°",
+      "Prone with no rotation"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-7-q033",
+    "lectureId": "img-7",
+    "text": "Lumbar spine oblique: centering point?",
+    "options": [
+      "Towards the mid-clavicular line on the raised side at the level of the lower costal margin",
+      "Midline at the level of the lower costal margin",
+      "10 cm posterior to ASIS",
+      "2.5 cm below sternal angle"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-7-q034",
+    "lectureId": "img-7",
+    "text": "The \"Scottie dog\" appearance is seen in:",
+    "options": [
+      "AP lumbar",
+      "Lateral lumbar",
+      "Oblique lumbar",
+      "Lateral thoracic"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "img-7-q035",
+    "lectureId": "img-7",
+    "text": "Which part of Scottie dog represents the superior articular process?",
+    "options": [
+      "Ear",
+      "Nose",
+      "Front leg",
+      "Eye"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-7-q036",
+    "lectureId": "img-7",
+    "text": "Why oblique lumbar projection?",
+    "options": [
+      "To reduce the dose",
+      "Because AP and lateral cannot show the pars fracture",
+      "To show the kyphosis",
+      "No reason"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "img-7-q037",
+    "lectureId": "img-7",
+    "text": "Pars interarticularis is:",
+    "options": [
+      "A small bridge of bone between the superior and inferior joints of the vertebra",
+      "The body of the vertebra",
+      "The spinous process",
+      "The intervertebral disc"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-7-q038",
+    "lectureId": "img-7",
+    "text": "Where is the pars hidden on AP and lateral lumbar?",
+    "options": [
+      "AP: behind the pedicle; Lateral: behind the vertebral body",
+      "AP: behind the vertebral body; Lateral: behind the pedicle",
+      "Behind the sacrum in both",
+      "It is not hidden"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "img-7-q039",
+    "lectureId": "img-7",
+    "text": "Purpose of lumbar oblique:",
+    "options": [
+      "To diagnose spondylolysis",
+      "To diagnose scoliosis",
+      "To show lordosis",
+      "To show the SI joints only"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-7-q040",
+    "lectureId": "img-7",
+    "text": "If the pars breaks, the patient has:",
+    "options": [
+      "Chronic low back pain, especially in young athletes",
+      "Neck pain only",
+      "No symptoms ever",
+      "Headache"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-7-q041",
+    "lectureId": "img-7",
+    "text": "Which pathology causes \"bamboo spine\"?",
+    "options": [
+      "Osteoporosis",
+      "Ankylosing spondylitis",
+      "Scoliosis",
+      "Disc herniation"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "img-8-q001",
+    "lectureId": "img-8",
+    "text": "Sacrum articulates with L5 superiorly and coccyx inferiorly.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-8-q002",
+    "lectureId": "img-8",
+    "text": "Sacral canal contains spinal cord.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "img-8-q003",
+    "lectureId": "img-8",
+    "text": "For sacrum and coccyx AP, hips and knees are flexed and exposure is made on arrested expiration.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-8-q004",
+    "lectureId": "img-8",
+    "text": "Coccyx AP axial requires more cephalad angle than sacrum.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "img-8-q005",
+    "lectureId": "img-8",
+    "text": "Over-rotation is common error in lateral sacrum.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-8-q006",
+    "lectureId": "img-8",
+    "text": "Lateral sacrum and coccyx can be taken separately for better detail.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-8-q007",
+    "lectureId": "img-8",
+    "text": "Patient position for AP Axial Sacrum:",
+    "options": [
+      "Supine",
+      "Prone",
+      "Lateral",
+      "Erect"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-8-q008",
+    "lectureId": "img-8",
+    "text": "MSP in AP axial sacrum and coccyx:",
+    "options": [
+      "Perpendicular to the table",
+      "Parallel to the table",
+      "Rotated 45° to the table",
+      "Tilted 15° to the table"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-8-q009",
+    "lectureId": "img-8",
+    "text": "Why suspend respiration in AP axial sacrum and coccyx:",
+    "options": [
+      "To reduce motion artifact",
+      "To increase SID",
+      "To increase magnification",
+      "No reason"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-8-q010",
+    "lectureId": "img-8",
+    "text": "AP Axial Sacrum direction:",
+    "options": [
+      "15 degrees cephalad",
+      "10 degrees caudal",
+      "Vertical",
+      "Horizontal"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-8-q011",
+    "lectureId": "img-8",
+    "text": "Why 15° cephalad for AP sacrum:",
+    "options": [
+      "To elongate sacrum and project it clear of symphysis",
+      "To shorten",
+      "No reason",
+      "For coccyx"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-8-q012",
+    "lectureId": "img-8",
+    "text": "Why is AP axial preferred over AP for sacrum?",
+    "options": [
+      "To open sacral segments",
+      "To reduce dose",
+      "To show coccyx better",
+      "To blur bowel"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-8-q013",
+    "lectureId": "img-8",
+    "text": "Sacrum AP: centering point?",
+    "options": [
+      "5 cm above symphysis pubis",
+      "Midsagittal plane midway between the level of the symphysis pubis and ASIS",
+      "10 cm posterior to ASIS",
+      "Lower costal margin"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "img-8-q014",
+    "lectureId": "img-8",
+    "text": "Palpable landmark for sacrum and coccyx centering points:",
+    "options": [
+      "Anterior superior iliac spine (ASIS)",
+      "Odontoid process",
+      "Mastoid process",
+      "Thyroid cartilage"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-8-q015",
+    "lectureId": "img-8",
+    "text": "Which projection uses 70–80 kVp and 20–30 mAs?",
+    "options": [
+      "Sacrum AP",
+      "Coccyx AP",
+      "Lateral sacrum and coccyx",
+      "Lumbar spine lateral"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-8-q016",
+    "lectureId": "img-8",
+    "text": "AP sacrum shows:",
+    "options": [
+      "AP axial view sacrum, SI joints symmetric",
+      "Posterior skull",
+      "Lateral skull",
+      "Base skull"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-8-q017",
+    "lectureId": "img-8",
+    "text": "If sacrum foreshortened on AP:",
+    "options": [
+      "Decrease cephalad angle",
+      "Increase angle",
+      "Vertical",
+      "Horizontal"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "img-8-q018",
+    "lectureId": "img-8",
+    "text": "If sacrum appears foreshortened on AP axial, what should you do?",
+    "options": [
+      "Increase cephalad angle",
+      "Decrease cephalad angle",
+      "Increase caudal",
+      "Do lateral"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-8-q019",
+    "lectureId": "img-8",
+    "text": "Patient position for AP Axial Coccyx:",
+    "options": [
+      "Supine",
+      "Prone",
+      "Lateral",
+      "Erect"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-8-q020",
+    "lectureId": "img-8",
+    "text": "AP Axial Coccyx direction:",
+    "options": [
+      "10 degrees caudal",
+      "15 degrees cephalad",
+      "Vertical",
+      "Horizontal"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-8-q021",
+    "lectureId": "img-8",
+    "text": "Why 10° caudal for AP coccyx:",
+    "options": [
+      "To elongate coccyx and project clear of symphysis",
+      "To shorten",
+      "No reason",
+      "For sacrum"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-8-q022",
+    "lectureId": "img-8",
+    "text": "For AP axial coccyx, CR is 2 inches above symphysis pubis with:",
+    "options": [
+      "10° caudal",
+      "15° cephalad",
+      "10° cephalad",
+      "15° caudal"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-8-q023",
+    "lectureId": "img-8",
+    "text": "Exposure for coccyx AP:",
+    "options": [
+      "70–80 kVp, 15 mAs",
+      "70–80 kVp, 20–30 mAs",
+      "80 kVp, 30–40 mAs",
+      "60–70 kVp, 5–10 mAs"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-8-q024",
+    "lectureId": "img-8",
+    "text": "Why lower mAs for coccyx than sacrum:",
+    "options": [
+      "Coccyx is a small, thin bone",
+      "Smaller cassette for coccyx",
+      "Longer SID for coccyx",
+      "No reason"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-8-q025",
+    "lectureId": "img-8",
+    "text": "AP coccyx shows:",
+    "options": [
+      "AP axial coccyx segments",
+      "Sacrum only",
+      "Lumbar",
+      "Skull"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-8-q026",
+    "lectureId": "img-8",
+    "text": "The small bony projection in the coccyx is called:",
+    "options": [
+      "Tubercle",
+      "ASIS",
+      "Symphysis pubis",
+      "Spinous process"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-8-q027",
+    "lectureId": "img-8",
+    "text": "Patient position for Lateral Sacrum/Coccyx:",
+    "options": [
+      "Lateral recumbent",
+      "Supine",
+      "Prone",
+      "PA"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-8-q028",
+    "lectureId": "img-8",
+    "text": "Why pad between the knees in lateral sacrum and coccyx:",
+    "options": [
+      "To maintain alignment and reduce pelvic or lumbar rotation",
+      "To increase the thickness of the sacrum",
+      "To increase the beam angle",
+      "To replace the IR"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-8-q029",
+    "lectureId": "img-8",
+    "text": "Lateral sacrum and coccyx: patient position?",
+    "options": [
+      "Supine with hips flexed",
+      "Lateral decubitus with pillow between knees",
+      "Prone with pillow under the head",
+      "Erect holding weights"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "img-8-q030",
+    "lectureId": "img-8",
+    "text": "Lateral Sacrum direction:",
+    "options": [
+      "Horizontal",
+      "Vertical",
+      "15° cephalad",
+      "10° caudal"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "img-8-q031",
+    "lectureId": "img-8",
+    "text": "Lateral sacrum and coccyx for a trauma patient who cannot turn (cross-table, supine): direction of X-ray?",
+    "options": [
+      "Horizontal",
+      "Vertical",
+      "15° cephalad",
+      "10° caudal"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-8-q032",
+    "lectureId": "img-8",
+    "text": "Lateral sacrum and coccyx: centering point?",
+    "options": [
+      "10 cm posterior to ASIS",
+      "5 cm above symphysis pubis",
+      "Midway between symphysis pubis and ASIS",
+      "At the level of costal margin"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-8-q033",
+    "lectureId": "img-8",
+    "text": "Which projection uses 80 kVp and 30–40 mAs?",
+    "options": [
+      "Lateral sacrum and coccyx",
+      "Sacrum AP",
+      "Coccyx AP",
+      "Lumbar spine AP"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-8-q034",
+    "lectureId": "img-8",
+    "text": "Why higher mAs in lateral sacrum and coccyx:",
+    "options": [
+      "The coccyx becomes thinner",
+      "The beam passes through a thicker region",
+      "The SID is reduced",
+      "No reason"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "img-8-q035",
+    "lectureId": "img-8",
+    "text": "Lateral sacrum shows:",
+    "options": [
+      "Lateral sacrum and coccyx, L5-S1 junction",
+      "AP sacrum",
+      "Skull",
+      "Chest"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-8-q036",
+    "lectureId": "img-8",
+    "text": "In lateral sacrum, what indicates correct positioning?",
+    "options": [
+      "Superimposed femoral heads",
+      "Greater sciatic notches superimposed",
+      "Iliac wings superimposed",
+      "Both b & c"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "img-8-q037",
+    "lectureId": "img-8",
+    "text": "L5–S1 region is located:",
+    "options": [
+      "Between the last lumbar vertebra and the first sacral segment",
+      "Between L4 and L5",
+      "Between the sacrum and coccyx",
+      "Between L1 and L2"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-8-q038",
+    "lectureId": "img-8",
+    "text": "L5–S1 can be evaluated further when needed by:",
+    "options": [
+      "MRI and CT",
+      "Ultrasound and mammography",
+      "Dental panoramic imaging",
+      "Fluoroscopy and mammography"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-8-q039",
+    "lectureId": "img-8",
+    "text": "SID, IR size, and collimation for sacrum and coccyx projections:",
+    "options": [
+      "100 cm; 24 × 30 cm; area of interest",
+      "150 cm; 35 × 43 cm; whole lumbar spine",
+      "100 cm; 18 × 24 cm; outer margins of skull",
+      "180 cm; 10 × 10 cm; open mouth"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-8-q040",
+    "lectureId": "img-8",
+    "text": "Which description of the sacrum images is correct?",
+    "options": [
+      "AP: SI joints approximately S-shaped; Lateral: sacrococcygeal region approximately C-shaped, about 15–20 cm",
+      "AP: SI joints approximately C-shaped; Lateral: region approximately S-shaped, about 35–40 cm",
+      "Both appear X-shaped",
+      "Both appear V-shaped, about 5–10 cm"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-8-q041",
+    "lectureId": "img-8",
+    "text": "Difference between male and female sacrum:",
+    "options": [
+      "Male longer and narrower",
+      "Female longer",
+      "No difference",
+      "Male has 4 segments"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "img-8-q042",
+    "lectureId": "img-8",
+    "text": "Which projection best evaluates sacral fracture?",
+    "options": [
+      "AP only",
+      "AP axial + Lateral",
+      "Oblique only",
+      "AP pelvis"
+    ],
+    "correct": 1
+  }
+]
