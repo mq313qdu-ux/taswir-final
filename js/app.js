@@ -86,10 +86,10 @@
     const groups = [];
     c.lectures.forEach((l, i) => {
       let g = groups[groups.length - 1];
-      if (!g || g.name !== l.section) groups.push((g = { name: l.section, cards: [], total: 0 }));
-      g.cards.push(card(l, i)); g.total += c.byLecture.get(l.id).length;
+      if (!g || g.name !== l.section) groups.push((g = { name: l.section, cards: [] }));
+      g.cards.push(card(l, i));
     });
-    return strip + groups.map((g) => `${g.name ? `<div class="section-head"><h2>📚 ${esc(g.name)}</h2><span class="badge">${g.cards.length === 1 ? 'محاضرة واحدة' : g.cards.length === 2 ? 'محاضرتان' : g.cards.length + ' محاضرات'} · ${g.total} سؤال</span></div>` : ''}<div class="lecture-grid">${g.cards.join('')}</div>`).join('');
+    return strip + groups.map((g) => `${g.name ? `<div class="section-head"><h2>📚 ${esc(g.name)}</h2></div>` : ''}<div class="lecture-grid">${g.cards.join('')}</div>`).join('');
   }
 
   function qRow(q, snap, right) {
