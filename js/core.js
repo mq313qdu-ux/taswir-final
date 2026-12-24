@@ -80,13 +80,14 @@
     const isCorrect = choice === q.correct;
     session.answers[qid] = { choice, isCorrect, at: ts };
     session.updatedAt = ts;
-    state.latest[qid] = { choice, isCorrect, at: ts, sessionId: session.id };
-    let m = state.mistakes[qid];
+    const base = q.retryOf || qid; // a repeated question updates the original's progress
+    state.latest[base] = { choice, isCorrect, at: ts, sessionId: session.id };
+    let m = state.mistakes[base];
     if (isCorrect) {
       if (m && m.status === 'active') { m.status = 'resolved'; m.resolvedAt = ts; }
       state.runs.correct++; if (state.runs.correct > state.runs.best) state.runs.best = state.runs.correct;
     } else {
-      if (!m) m = state.mistakes[qid] = { firstAt: ts, wrongCount: 0 };
+      if (!m) m = state.mistakes[base] = { firstAt: ts, wrongCount: 0 };
       m.status = 'active'; m.wrongCount = (m.wrongCount || 0) + 1; m.lastAt = ts; delete m.resolvedAt;
       m.text = q.text; m.lectureId = q.lectureId;
       state.runs.correct = 0;
@@ -115,7 +116,8 @@
     const id = 'a_' + session.id;
     const existing = state.attempts.find((a) => a.id === id);
     if (existing) { delete state.sessions[session.id]; return { attempt: existing, newAchievements: [], duplicate: true }; }
-    const items = session.qids.filter((qid) => session.answers[qid]).map((qid) => {
+    const again = session.qids.filter((qid) => qid.endsWith('~r') && session.answers[qid]);
+    const items = session.qids.filter((qid) => session.answers[qid] && !qid.endsWith('~r')).map((qid) => {
       const q = content.qById.get(qid), a = session.answers[qid];
       const en = content.enrichment.get(qid);
       return { qid, lectureId: q ? q.lectureId : null, text: q ? q.text : '', options: q ? q.options.slice() : [],
@@ -128,6 +130,7 @@
       startedAt: session.startedAt, completedAt: ts, durationMs: session.elapsedMs || 0,
       correct, wrong: total - correct, total, pct: U.pct(correct, total),
       full: session.kind === 'lecture' && !!session.fullSet && !!lec && total === (content.byLecture.get(session.lectureId) || []).length,
+      retry: { total: again.length, fixed: again.filter((qid) => session.answers[qid].isCorrect).length },
       hintsUsed: session.hintsUsed || 0, celebrated: false, items
     };
     state.attempts.push(attempt);

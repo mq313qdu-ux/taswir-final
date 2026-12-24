@@ -1,5 +1,6 @@
 /* QDU quiz engine UI: question view, keyboard, translation, hints, TTS, results. Subject-agnostic. */
 (function (g) {
+  const X = g.QDU.Extras;
   const QDU = g.QDU, U = QDU.util, C = QDU.core, TTS = QDU.TTS, esc = U.esc;
   const $ = (s) => document.querySelector(s);
   const Quiz = (QDU.Quiz = {});
@@ -8,7 +9,10 @@
   const App = () => QDU.App;
   const st = () => App().state, content = () => App().content;
   const curQ = () => content().qById.get(session.qids[session.idx]);
-  const resetUi = () => { ui = { sel: -1, why: false, fresh: false, settingsOpen: ui.settingsOpen || false }; };
+  const svg = (d) => `<svg class="ri" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+  const ic = { ok: svg('<path d="M4.5 12.5l5 5L19.5 7"/>'), no: svg('<path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/>'), again: svg('<path d="M4 12a8 8 0 0 1 13.700-5.600L20 8.500M20 4v4.500h-4.500M20 12a8 8 0 0 1-13.700 5.600L4 15.500M4 20v-4.500h4.500"/>'),
+    key: svg('<circle cx="8" cy="15.500" r="4.500"/><path d="M11.500 12.500L20 4M16 8l3 3"/>'), bulb: svg('<path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.500 10.900c.6.500 1 1.200 1 2.100h5c0-.9.4-1.600 1-2.100A6 6 0 0 0 12 3z"/>'), save: svg('<path d="M7 4h10a1.500 1.500 0 0 1 1.500 1.500V20L12 16l-6.500 4V5.500A1.500 1.500 0 0 1 7 4z"/>') };
+  const resetUi = () => { ui = { gl: null, sym: -1, sel: -1, why: false, fresh: false, settingsOpen: ui.settingsOpen || false }; };
 
   /* ---------- time / autosave ---------- */
   function tick() { const now = Date.now(); if (session && lastTick) session.elapsedMs = (session.elapsedMs || 0) + Math.min(now - lastTick, 5000); lastTick = now; }
@@ -30,8 +34,8 @@
     const lid = lectureId == null ? null : lectureId;
     const ex = Object.values(st().sessions).find((s) => s.kind === kind && s.lectureId === lid);
     if (ex) {
-      const r = await A.dialog({ title: 'لديك اختبار غير مكتمل', text: `«${ex.title}» — أُجيب عن ${Object.keys(ex.answers).length} من ${ex.qids.length}. هل تريد الاستكمال أم البدء من جديد (يحذف التقدم السابق)؟`,
-        buttons: [{ id: 'cancel', label: 'إلغاء' }, { id: 'new', label: 'بدء جديد', cls: 'danger' }, { id: 'resume', label: 'استكمال', cls: 'primary' }] });
+      const r = await A.dialog({ icon: 'play', title: 'عندك اختبار ما كملته', name: ex.title, text: 'تكمله من نفس السؤال، لو تبدأ من جديد؟ البداية الجديدة تمسح تقدمك بهذا الاختبار.', done: Object.keys(ex.answers).length, total: ex.qids.length, time: ex.elapsedMs,
+        buttons: [{ id: 'resume', label: 'كمّل من وين ما وگفت', cls: 'primary', icon: 'play' }, { id: 'new', label: 'ابدأ من جديد', cls: 'soft', icon: 'again' }, { id: 'cancel', label: 'إلغاء', cls: 'plain' }] });
       if (r === 'resume') return A.go('#/quiz/' + ex.id);
       if (r !== 'new') return;
       delete st().sessions[ex.id];
@@ -89,7 +93,8 @@
     const fresh = ui.fresh; ui.fresh = false;
     const ans = session.answers[q.id], n = session.qids.length, idx = session.idx, last = idx === n - 1;
     const tr = trData(en), mode = set.translate, showQ = mode === 'question' || mode === 'both', showO = mode === 'options' || mode === 'both';
-    const isFav = !!s.favorites[q.id], removed = removedOf(q), head = lectureHead();
+    const x = en.x || null, isFav = !!s.favorites[q.retryOf || q.id], removed = removedOf(q), head = lectureHead();
+    const keys = en.key || (x && x.key) || [], marked = !!ans && keys.length > 0 && (!ans.isCorrect || !!x); // the key phrase lights up after a wrong answer
     const optHtml = q.options.map((o, i) => {
       const cls = ['option-btn'], isRem = removed.includes(i);
       if (isRem) cls.push('removed');
@@ -103,7 +108,8 @@
     if (showO && !(tr && Array.isArray(tr.options) && tr.options.length)) trBlock += `<div class="tr-note">لا تتوفر ترجمة للاختيارات بعد.</div>`;
 
     let extra = '';
-    if (ans && !ans.isCorrect) extra += `<div class="feedback-box error">❌ الإجابة الصحيحة: <span class="ltr-tag" dir="ltr">${U.letter(q.correct)}) ${esc(q.options[q.correct])}</span><br>${en.explanation ? esc(en.explanation) : 'لا يتوفر شرح لهذا السؤال بعد.'}</div>`;
+    if (ans && !ans.isCorrect) extra += feedbackHtml(q, en, marked);
+    if (ans && x) extra += X.after(x, ans, ui, q);
     if (ans && ui.why) extra += whyHtml(q, en);
 
     const left = C.MAX_HINTS - (session.hintsUsed || 0), usedHere = removed.length > 0, canHint = !usedHere && left > 0 && q.options.length > 2;
@@ -124,11 +130,14 @@
       <div class="toolbar">
         <button class="chip ${isFav ? 'on' : ''}" data-act="qFav" aria-pressed="${isFav}">${isFav ? '⭐ في المفضلة' : '☆ مفضلة'}</button>
         ${ans ? `<button class="chip ${ui.why ? 'on' : ''}" data-act="qWhy">🧠 لماذا هذه الإجابة؟</button>` : hintChip}
+        ${x && !ans && !q.retryOf ? `<button class="chip ${(session.guess || {})[q.id] ? 'on' : ''}" data-act="qGuess" aria-pressed="${!!(session.guess || {})[q.id]}" title="أشّرها إذا مو متأكد">🎲 دا أخمّن</button>` : ''}
         <span class="seg" role="group" aria-label="الترجمة">${[['off', 'بدون ترجمة'], ['question', 'السؤال'], ['options', 'الاختيارات'], ['both', 'الكل']].map(([v, l]) => `<button class="${mode === v ? 'on' : ''}" data-act="qTr" data-v="${v}">${l}</button>`).join('')}</span>
         <button class="chip ${playing ? 'on' : ''}" data-act="qTts" ${ttsOk ? '' : 'disabled'}>${playing ? '⏹ إيقاف' : '🔊 قراءة'}</button>
       </div>
       <div class="question-section">
-        <div class="question-header"><div class="question-text q-text" dir="ltr" lang="en"><span class="q-num">${idx + 1}.</span> ${esc(q.text)}</div></div>
+        ${q.retryOf ? `<div class="x-retry">${ic.again}<span>رجعلك هذا السؤال، ركّز عليه هالمرة</span></div>` : ''}
+        <div class="question-header"><div class="question-text q-text" dir="ltr" lang="en"><span class="q-num">${idx + 1}.</span> ${X.text(q.text, { key: keys, gloss: x && x.gloss }, marked, ui.gl)}</div></div>
+        ${x ? X.gloss(x, ui.gl) : ''}${x && x.clues ? X.clues(x, (session.clues || {})[q.id] || 1, !!ans) : ''}
         ${trBlock}
         <div class="options-container">${optHtml}</div>
         ${extra}
@@ -139,13 +148,22 @@
 
   function whyHtml(q, en) {
     const why = en.why || {}, wrong = why.wrong || {};
-    const corr = why.correct || en.explanation;
-    const items = q.options.map((o, i) => (i !== q.correct && wrong[i] ? `<li><span class="ltr-tag">${U.letter(i)})</span> ${esc(wrong[i])}</li>` : '')).join('');
-    const missingSome = q.options.some((o, i) => i !== q.correct && !wrong[i]);
-    return `<div class="why-box"><h4>🧠 لماذا هذه الإجابة؟</h4>
-      <p><b>الإجابة الصحيحة <span class="ltr-tag">${U.letter(q.correct)})</span>:</b> ${corr ? esc(corr) : 'لا يتوفر تعليل لهذه الإجابة بعد.'}</p>
-      ${items ? `<b>سبب عدم صحة البدائل:</b><ul>${items}</ul>` : ''}
-      ${missingSome ? `<p style="margin:0;opacity:.8">${items ? 'لم يُضف شرح لباقي البدائل بعد.' : 'لم يُضف شرح للبدائل الأخرى بعد.'}</p>` : ''}</div>`;
+    const given = session.answers[q.id], same = !!given && !given.isCorrect && corrIs(why.correct, en.explanation); // the box above already says it
+    const corr = why.correct || en.explanation, wr = q.options.map((o, i) => [o, i]).filter(([, i]) => i !== q.correct && wrong[i]), miss = q.options.length - 1 - wr.length;
+    return `<div class="why-box"><h4>${ic.bulb}لماذا هذه الإجابة؟</h4>
+      <div class="why-ok"><i>${ic.ok}</i><div><small>الإجابة الصحيحة</small><b dir="ltr">${U.letter(q.correct)}) ${esc(q.options[q.correct])}</b>${same ? '' : `<p>${corr ? esc(corr) : 'لا يتوفر تعليل لهذه الإجابة بعد.'}</p>`}</div></div>
+      ${wr.length ? `<h5>ليش الباقي غلط؟</h5><ul>${wr.map(([o, i]) => `<li><i>${U.letter(i)}</i><div><b dir="ltr">${esc(o)}</b><p>${esc(wrong[i])}</p></div></li>`).join('')}</ul>` : ''}
+      ${miss ? `<p class="why-miss">${wr.length ? 'لم يُضف شرح لباقي البدائل بعد.' : 'لم يُضف شرح للبدائل الأخرى بعد.'}</p>` : ''}</div>`;
+  }
+
+  const corrIs = (w, e) => !!e && (!w || w.trim() === e.trim());
+  function feedbackHtml(q, en, marked) {
+    const first = session.qids.find((id) => session.answers[id] && !session.answers[id].isCorrect) === q.id; // explain the yellow colour once per quiz
+    const back = session.qids.includes(q.id + '~r') && !session.answers[q.id + '~r'];
+    return `<div class="fx" role="status"><div class="fx-ans"><i>${ic.ok}</i><div><small>الإجابة الصحيحة</small><b dir="ltr">${U.letter(q.correct)}) ${esc(q.options[q.correct])}</b></div></div>
+      <div class="fx-ex"><h4>${ic.bulb}الشرح</h4><p>${en.explanation ? esc(en.explanation) : 'لا يتوفر شرح لهذا السؤال بعد.'}</p></div>
+      ${marked && first ? `<div class="fx-note key">${ic.key}<span>الكلمة <mark class="x-key">المفتاح</mark> ملونة بالسؤال، هي اللي تدلك على الجواب.</span></div>` : ''}
+      ${q.retryOf ? `<div class="fx-note">${ic.save}<span>بقى بقسم الأخطاء، تدرب عليه من هناك بأي وقت.</span></div>` : back ? `<div class="fx-note">${ic.again}<span>راح يرجعلك هذا السؤال بعد شوية حتى تصححه.</span></div>` : ''}</div>`;
   }
 
   /* ---------- navigation inside quiz ---------- */
@@ -154,10 +172,15 @@
     const q = curQ(); if (session.answers[q.id]) return;
     const r = C.recordAnswer(st(), content(), session, q.id, i, Date.now());
     if (!r.ok) return;
-    ui.sel = i; ui.fresh = true; persist();
-    r.newAchievements.forEach((a) => App().toast('🏅 إنجاز جديد: ' + a.title, 'gold', 3800));
+    const x = (content().enrichment.get(q.id) || {}).x;
+    if (!q.retryOf) { // a wrong answer returns the question once, two questions later; the first answer is the one that counts
+      const guess = !!x && !!(session.guess || {})[q.id]; if (guess) session.answers[q.id].guess = true;
+      if ((!r.isCorrect && App().site.retryWrong !== false) || guess) session.qids.splice(Math.min(session.idx + 3, session.qids.length), 0, q.id + '~r');
+    }
+    ui.sel = i; ui.fresh = true; ui.gl = null; persist();
+    QDU.Pages.unlock(r.newAchievements);
     renderQuiz(); App().renderNav();
-    if (r.isCorrect) {
+    if (r.isCorrect && !x) { // questions with extra notes wait for the student to read them
       const sid = session.id, at = session.idx;
       cancelAdvance();
       advanceTimer = setTimeout(() => { advanceTimer = null; if (session && session.id === sid && session.idx === at) next(); }, ADVANCE_MS);
@@ -177,7 +200,7 @@
     if (un >= 0) { go(un); return App().toast('بقيت أسئلة بلا إجابة', ''); }
     const r = C.finalizeSession(st(), content(), session, Date.now());
     App().save(); clearInterval(tickTimer); session = null;
-    r.newAchievements.forEach((a) => App().toast('🏅 إنجاز جديد: ' + a.title, 'gold', 3800));
+    QDU.Pages.unlock(r.newAchievements);
     App().go('#/results/' + r.attempt.id);
   }
 
@@ -204,7 +227,11 @@
     Object.assign(App().actions, {
       qAnswer: (b) => answer(+b.dataset.i),
       qPrev: prev, qNext: next,
-      qFav: () => { const q = curQ(), on = C.toggleFavorite(st(), q, Date.now()); App().save(); renderQuiz(); App().renderNav(); App().toast(on ? '⭐ أُضيف إلى المفضلة' : 'أُزيل من المفضلة'); },
+      qGuess: () => { const q = curQ(); session.guess = session.guess || {}; session.guess[q.id] = !session.guess[q.id]; persist(); renderQuiz(); },
+      qGloss: (b) => { ui.gl = ui.gl === b.dataset.t ? null : b.dataset.t; renderQuiz(); },
+      qSym: (b) => { ui.sym = ui.sym === +b.dataset.i ? -1 : +b.dataset.i; renderQuiz(); },
+      qClue: () => { const q = curQ(); session.clues = session.clues || {}; session.clues[q.id] = (session.clues[q.id] || 1) + 1; persist(); renderQuiz(); },
+      qFav: () => { let q = curQ(); if (q.retryOf) q = content().qById.get(q.retryOf); const on = C.toggleFavorite(st(), q, Date.now()); App().save(); renderQuiz(); App().renderNav(); App().toast(on ? '⭐ أُضيف إلى المفضلة' : 'أُزيل من المفضلة'); },
       qHint: () => {
         const q = curQ(), r = C.useHint(session, q);
         if (!r.ok) return App().toast({ exhausted: 'استُهلكت التلميحات الثلاثة لهذا الاختبار', used: 'استخدمت التلميح لهذا السؤال', toofew: 'لا يمكن حذف خيارات من سؤال بخيارين' }[r.reason] || '', '');
@@ -219,8 +246,9 @@
       qExit: async () => {
         cancelAdvance();
         if (!Quiz.hasUnsaved()) { delete st().sessions[session.id]; App().save(); session = null; return App().go('#/'); }
-        const r = await App().dialog({ title: 'اختبارك غير مكتمل', text: 'تم حفظ تقدمك تلقائيًا، ويمكنك استكمال الاختبار لاحقًا من صفحة «غير المكتملة». هل تريد الخروج الآن؟',
-          buttons: [{ id: 'stay', label: 'متابعة الاختبار', cls: 'primary' }, { id: 'exit', label: 'حفظ والخروج' }] });
+        const d = session.qids.filter((id) => session.answers[id]).length;
+        const r = await App().dialog({ icon: 'door', title: 'تريد تطلع من الاختبار؟', text: 'تقدمك محفوظ، وتلگاه بصفحة «غير المكتملة» ترجعله بأي وقت.', done: d, total: session.qids.length,
+          buttons: [{ id: 'stay', label: 'أكمل الاختبار', cls: 'primary', icon: 'play' }, { id: 'exit', label: 'احفظ واطلع', cls: 'soft', icon: 'save' }] });
         if (r === 'exit') App().go('#/');
       },
       retake: (b) => {
@@ -296,63 +324,5 @@
     });
   };
 
-  /* ---------- results ---------- */
-  function animateValue(el, from, to, dur) {
-    if (!el) return; const t0 = performance.now();
-    (function step(t) { const p = Math.min((t - t0) / dur, 1); el.textContent = Math.floor(from + (to - from) * (1 - Math.pow(1 - p, 4))); if (p < 1) requestAnimationFrame(step); })(t0);
-  }
-  function confetti(count) {
-    if (g.matchMedia && g.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    const old = $('#confettiCanvas'); if (old) old.remove();
-    const canvas = document.createElement('canvas'); canvas.id = 'confettiCanvas'; canvas.className = 'confetti-canvas';
-    canvas.width = innerWidth; canvas.height = innerHeight; document.body.appendChild(canvas);
-    const ctx = canvas.getContext && canvas.getContext('2d'); if (!ctx) return;
-    const ps = Array.from({ length: count }, () => ({ x: Math.random() * canvas.width, y: Math.random() * canvas.height - canvas.height, r: Math.random() * 6 + 4, d: Math.random() * 150, color: `hsl(${Math.random() * 360},70%,60%)`, tilt: 0, inc: Math.random() * 0.07 + 0.05, ang: 0 }));
-    let alive = true; setTimeout(() => { alive = false; canvas.remove(); }, 5000);
-    (function draw() {
-      if (!alive) return; ctx.clearRect(0, 0, canvas.width, canvas.height);
-      ps.forEach((p, i) => { ctx.beginPath(); ctx.lineWidth = p.r / 2; ctx.strokeStyle = p.color; ctx.moveTo(p.x + p.tilt + p.r, p.y); ctx.lineTo(p.x + p.tilt, p.y + p.tilt + p.r); ctx.stroke();
-        p.ang += p.inc; p.y += (Math.cos(p.d) + 3 + p.r / 2) / 2; p.tilt = Math.sin(p.ang - i / 3) * 15; if (p.y > canvas.height) { p.x = Math.random() * canvas.width; p.y = -30; } });
-      requestAnimationFrame(draw);
-    })();
-  }
-
-  Quiz.results = function (id) {
-    const A = App(), a = st().attempts.find((x) => x.id === id); if (!a) return false;
-    const rt = C.rating(a.pct), tone = rt.key === 'perfect' ? 'excellent' : rt.key;
-    const c = content();
-    const review = a.items.map((it, i) => {
-      const live = c.qById.has(it.qid), en = c.enrichment.get(it.qid), ex = (en && en.explanation) || it.explanation;
-      return `<div class="review-q ${it.isCorrect ? 'ok' : 'no'}"><div>${it.isCorrect ? '✅' : '❌'} سؤال ${i + 1}${live ? '' : ' <span class="badge warn">محذوف من المحتوى الحالي</span>'}</div>
-        <div class="q">${i + 1}. ${esc(it.text)}</div>
-        ${it.isCorrect ? '' : `<div class="a u">إجابتك: ${U.letter(it.choice)}) ${esc(it.options[it.choice])}</div>`}
-        <div class="a c">الإجابة الصحيحة: ${U.letter(it.correct)}) ${esc(it.options[it.correct])}</div>
-        <div class="ex">${ex ? esc(ex) : '<span style="opacity:.7">لا يتوفر شرح لهذا السؤال.</span>'}</div></div>`;
-    }).join('');
-    $('#view').innerHTML = `<div class="quiz-container"><div class="results-container">
-      <h2 style="font-size:2rem;margin-bottom:6px;font-family:'Tajawal',sans-serif">النتيجة النهائية</h2>
-      <div class="item-sub" style="margin-bottom:12px;direction:auto">${esc(a.title)}</div>
-      <div class="results-chart-wrapper"><svg viewBox="0 0 200 200" class="circular-progress"><circle class="progress-ring-bg" cx="100" cy="100" r="85"></circle><circle class="progress-ring ${tone}" id="progressRing" cx="100" cy="100" r="85" stroke-dasharray="534" stroke-dashoffset="534"></circle></svg>
-        <div class="results-center-content"><div class="results-score ${tone}" id="finalScore">0%</div><div class="results-label">النسبة المئوية</div></div></div>
-      <div class="performance-badge ${rt.cls}">${rt.label}</div>
-      <div class="results-meta"><span class="badge">الدرجة: <b>${a.correct} / ${a.total}</b></span><span class="badge">⏱ ${U.fmtDur(a.durationMs)}</span>${a.hintsUsed ? `<span class="badge">💡 ${a.hintsUsed}</span>` : ''}<span class="badge">📅 ${esc(U.fmtDate(a.completedAt))}</span></div>
-      <div class="results-stats">
-        <div class="stat-card correct-card"><div class="stat-icon">✅</div><div class="stat-value" id="rc">0</div><div class="stat-label">إجابات صحيحة</div></div>
-        <div class="stat-card wrong-card"><div class="stat-icon">❌</div><div class="stat-value" id="rw">0</div><div class="stat-label">إجابات خاطئة</div></div>
-        <div class="stat-card total-card"><div class="stat-icon">📊</div><div class="stat-value" id="rt">0</div><div class="stat-label">مجموع الأسئلة</div></div></div>
-      <p class="results-message">${rt.msg}</p>
-      <div class="action-buttons"><button class="action-btn primary-btn" data-act="retake" data-id="${esc(a.id)}">إعادة الاختبار</button>
-        <button class="action-btn secondary-btn" data-act="toggleReview">مراجعة كاملة</button>
-        <a class="action-btn secondary-btn" style="text-decoration:none;display:inline-block" href="#/history">السجل</a>
-        <a class="action-btn secondary-btn" style="text-decoration:none;display:inline-block" href="#/">الرئيسية</a></div>
-      <div id="reviewContainer" class="hidden review-section"><button class="chip" data-act="toggleWrongOnly">الأخطاء فقط</button>${review}</div>
-    </div></div>`;
-    animateValue($('#rc'), 0, a.correct, 1200); animateValue($('#rw'), 0, a.wrong, 1200); animateValue($('#rt'), 0, a.total, 1200);
-    const sc = $('#finalScore'); let p = 0; const step = Math.max(1, Math.round(a.pct / 60));
-    const iv = setInterval(() => { p = Math.min(a.pct, p + step); sc.textContent = Math.round(p) + '%'; if (p >= a.pct) clearInterval(iv); }, 20);
-    setTimeout(() => { const ring = $('#progressRing'); if (ring) ring.style.strokeDashoffset = 2 * Math.PI * 85 * (1 - a.pct / 100); }, 100);
-    if (!a.celebrated) { a.celebrated = true; A.save(); if (a.pct >= 90) confetti(a.pct >= 100 ? 260 : 150); }
-    window.scrollTo(0, 0);
-    return true;
-  };
+  // results page: js/results.js
 })(window);

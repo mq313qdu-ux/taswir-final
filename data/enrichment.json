@@ -18,7 +18,10 @@
           "2": "ماكو مستوى بهذا الاسم.",
           "3": "MSP مستوى مو نقطة."
         }
-      }
+      },
+      "key": [
+        "MSP"
+      ]
     },
     "img-1-q002": {
       "translation": {
@@ -38,7 +41,10 @@
           "2": "هذا MSP.",
           "3": "هذا خط MML."
         }
-      }
+      },
+      "key": [
+        "Inter-Pupillary Line"
+      ]
     },
     "img-1-q003": {
       "translation": {
@@ -58,7 +64,10 @@
           "2": "هذا الأكانثيون acanthion.",
           "3": "هذا mental point."
         }
-      }
+      },
+      "key": [
+        "glabella"
+      ]
     },
     "img-1-q004": {
       "translation": {
@@ -78,7 +87,10 @@
           "2": "هذا mental point.",
           "3": "هذا الأكانثيون."
         }
-      }
+      },
+      "key": [
+        "nasion"
+      ]
     },
     "img-1-q005": {
       "translation": {
@@ -98,7 +110,10 @@
           "2": "هذا النازيون.",
           "3": "هذا mental point."
         }
-      }
+      },
+      "key": [
+        "acanthion"
+      ]
     },
     "img-1-q006": {
       "translation": {
@@ -118,7 +133,10 @@
           "2": "هاي الغلابيلا.",
           "3": "هذا الأكانثيون."
         }
-      }
+      },
+      "key": [
+        "mental point"
+      ]
     },
     "img-1-q007": {
       "translation": {
@@ -138,7 +156,10 @@
           "2": "هذا مو معنى الاختصار بالتصوير.",
           "3": "هذا مصطلح طوارئ وما إله علاقة بخطوط الجمجمة."
         }
-      }
+      },
+      "key": [
+        "EAM"
+      ]
     },
     "img-1-q008": {
       "translation": {
@@ -158,7 +179,10 @@
           "2": "هذا AML.",
           "3": "هذا MML."
         }
-      }
+      },
+      "key": [
+        "glabello-meatal"
+      ]
     },
     "img-1-q009": {
       "translation": {
@@ -178,7 +202,10 @@
           "2": "هذا AML.",
           "3": "هذا MML."
         }
-      }
+      },
+      "key": [
+        "orbito-meatal"
+      ]
     },
     "img-1-q010": {
       "translation": {
@@ -198,7 +225,10 @@
           "2": "هذا OML.",
           "3": "هذا MML."
         }
-      }
+      },
+      "key": [
+        "acanthio-meatal"
+      ]
     },
     "img-1-q011": {
       "translation": {
@@ -218,7 +248,10 @@
           "2": "هذا GML.",
           "3": "هذا OML."
         }
-      }
+      },
+      "key": [
+        "mento-meatal"
+      ]
     },
     "img-2-q001": {
       "translation": {
@@ -234,7 +267,10 @@
         "wrong": {
           "1": "العبارة صحيحة، لأن الـ lateral يغطي الجمجمة كلها من الجنب."
         }
-      }
+      },
+      "key": [
+        "lateral view"
+      ]
     },
     "img-2-q002": {
       "translation": {
@@ -254,7 +290,11 @@
           "2": "هذا للإسقاط الجانبي.",
           "3": "هذا لإسقاط Waters."
         }
-      }
+      },
+      "key": [
+        "Towne",
+        "patient position"
+      ]
     },
     "img-2-q003": {
       "translation": {
@@ -274,7 +314,11 @@
           "2": "45 ما تستعمل هنا.",
           "3": "10 قليلة وما تبين المنطقة الخلفية."
         }
-      }
+      },
+      "key": [
+        "Towne",
+        "caudal"
+      ]
     },
     "img-2-q004": {
       "translation": {
@@ -294,7 +338,11 @@
           "2": "الأكانثيون لـ Waters.",
           "3": "هاي لـ Skull lateral."
         }
-      }
+      },
+      "key": [
+        "Towne",
+        "centering point"
+      ]
     },
     "img-2-q005": {
       "translation": {
@@ -314,7 +362,11 @@
           "2": "هاي يبينها Waters و Caldwell.",
           "3": "هذا الـ lateral."
         }
-      }
+      },
+      "key": [
+        "Towne",
+        "structure"
+      ]
     },
     "img-2-q006": {
       "translation": {
@@ -334,7 +386,11 @@
           "2": "هذا Waters.",
           "3": "الخط المعتمد بالمحاضرة للـ AP هو OML."
         }
-      }
+      },
+      "key": [
+        "Skull AP",
+        "patient position"
+      ]
     },
     "img-2-q007": {
       "translation": {
@@ -354,7 +410,11 @@
           "2": "هذا Towne.",
           "3": "هذا Caldwell."
         }
-      }
+      },
+      "key": [
+        "Skull AP",
+        "direction"
+      ]
     },
     "img-2-q008": {
       "translation": {
@@ -374,7 +434,11 @@
           "2": "هاي لـ Towne.",
           "3": "هاي للـ lateral."
         }
-      }
+      },
+      "key": [
+        "Skull AP",
+        "centering point"
+      ]
     },
     "img-2-q009": {
       "translation": {
@@ -394,7 +458,11 @@
           "2": "هاي قيم عالية قريبة من swimmer's view.",
           "3": "هذا التعريض مال SMV."
         }
-      }
+      },
+      "key": [
+        "Skull AP",
+        "SID, IR size, and exposure"
+      ]
     },
     "img-2-q010": {
       "translation": {
@@ -414,7 +482,10 @@
           "2": "هذا SMV.",
           "3": "الجيوب إلها إسقاطات خاصة مثل Waters."
         }
-      }
+      },
+      "key": [
+        "Skull AP"
+      ]
     },
     "img-2-q011": {
       "translation": {
@@ -434,7 +505,11 @@
           "2": "30° هي زاوية الأشعة بـ Towne.",
           "3": "15° هي زاوية الأشعة بـ Caldwell."
         }
-      }
+      },
+      "key": [
+        "SMV",
+        "orbito-meatal line"
+      ]
     },
     "img-2-q012": {
       "translation": {
@@ -454,7 +529,11 @@
           "2": "هذا Towne.",
           "3": "هاي الزاوية ما مذكورة لـ SMV."
         }
-      }
+      },
+      "key": [
+        "SMV",
+        "direction"
+      ]
     },
     "img-2-q013": {
       "translation": {
@@ -474,7 +553,11 @@
           "2": "هاي لـ Towne.",
           "3": "هاي لـ Waters."
         }
-      }
+      },
+      "key": [
+        "SMV",
+        "centering point"
+      ]
     },
     "img-2-q014": {
       "translation": {
@@ -494,7 +577,10 @@
           "2": "Towne: 60–70 kVp و 10–20 mAs.",
           "3": "الـ lateral مثل Towne: 60–70 kVp و 10–20 mAs."
         }
-      }
+      },
+      "key": [
+        "75–80 kVp and 20–25 mAs"
+      ]
     },
     "img-2-q015": {
       "translation": {
@@ -514,7 +600,11 @@
           "2": "هذا Waters و Caldwell.",
           "3": "هذا nasal bone lateral."
         }
-      }
+      },
+      "key": [
+        "SMV",
+        "structure"
+      ]
     },
     "img-2-q016": {
       "translation": {
@@ -534,7 +624,11 @@
           "2": "MML عمودي بـ Waters.",
           "3": "GML ما يعتمد لهذا الإسقاط."
         }
-      }
+      },
+      "key": [
+        "lateral",
+        "perpendicular to IR"
+      ]
     },
     "img-2-q017": {
       "translation": {
@@ -554,7 +648,11 @@
           "2": "هذا Towne.",
           "3": "هذا Caldwell."
         }
-      }
+      },
+      "key": [
+        "lateral",
+        "direction"
+      ]
     },
     "img-2-q018": {
       "translation": {
@@ -574,7 +672,11 @@
           "2": "هاي للـ AP.",
           "3": "5 سم فوق EAM هاي لـ TMJ lateral، فلا تخلط بينهم."
         }
-      }
+      },
+      "key": [
+        "lateral",
+        "centering point"
+      ]
     },
     "img-2-q019": {
       "translation": {
@@ -594,7 +696,10 @@
           "2": "العنق إله إسقاط خاص.",
           "3": "أكو سبب واضح، هو شمول الجمجمة كلها."
         }
-      }
+      },
+      "key": [
+        "outer margins of the skull"
+      ]
     },
     "img-2-q020": {
       "translation": {
@@ -614,7 +719,10 @@
           "2": "180 ما تستعمل للجمجمة هنا.",
           "3": "60 قريبة كلش وتكبر الصورة."
         }
-      }
+      },
+      "key": [
+        "all skull views"
+      ]
     },
     "img-2-q021": {
       "translation": {
@@ -634,7 +742,10 @@
           "2": "35×43 للفقرات الصدرية والقطنية.",
           "3": "18×24 للجيوب والفك، وصغير على الجمجمة."
         }
-      }
+      },
+      "key": [
+        "AP vs lateral"
+      ]
     },
     "img-2-q022": {
       "translation": {
@@ -654,7 +765,10 @@
           "2": "35×43 للصدرية والقطنية.",
           "3": "10×10 هاي collimation مو حجم كاسيت للجمجمة."
         }
-      }
+      },
+      "key": [
+        "Towne and SMV"
+      ]
     },
     "img-2-q023": {
       "translation": {
@@ -674,7 +788,10 @@
           "2": "هاي قيم SMV.",
           "3": "هاي قيم swimmer's view."
         }
-      }
+      },
+      "key": [
+        "AP skull vs lateral skull"
+      ]
     },
     "img-2-q024": {
       "translation": {
@@ -694,7 +811,10 @@
           "2": "AP قيمه تختلف: 75 kVp و 8–10 mAs.",
           "3": "SMV أعلى: 75–80 kVp و 20–25 mAs."
         }
-      }
+      },
+      "key": [
+        "60–70 kVp and 10–20 mAs"
+      ]
     },
     "img-2-q025": {
       "translation": {
@@ -714,7 +834,10 @@
           "2": "هاي لإسقاطات الفك.",
           "3": "هاي لـ TMJ."
         }
-      }
+      },
+      "key": [
+        "all skull views"
+      ]
     },
     "img-3-q001": {
       "translation": {
@@ -730,7 +853,10 @@
         "wrong": {
           "1": "العبارة صحيحة، لأن الوضعية جانبية والحزمة أفقية."
         }
-      }
+      },
+      "key": [
+        "Nasal bone lateral"
+      ]
     },
     "img-3-q002": {
       "translation": {
@@ -750,7 +876,10 @@
           "2": "Towne هو AP axial للجمجمة.",
           "3": "SMV لقاعدة الجمجمة."
         }
-      }
+      },
+      "key": [
+        "occipito-mental (OM)"
+      ]
     },
     "img-3-q003": {
       "translation": {
@@ -770,7 +899,11 @@
           "1": "هذا Caldwell.",
           "2": "هذا الـ lateral."
         }
-      }
+      },
+      "key": [
+        "Waters",
+        "patient position"
+      ]
     },
     "img-3-q004": {
       "translation": {
@@ -790,7 +923,11 @@
           "2": "هذا Towne.",
           "3": "العمودي ما يبين مستوى السائل."
         }
-      }
+      },
+      "key": [
+        "lateral",
+        "direction"
+      ]
     },
     "img-3-q005": {
       "translation": {
@@ -810,7 +947,11 @@
           "2": "الغلابيلا علامة مو نقطة تمركز هنا.",
           "3": "هاي لعظم الأنف lateral."
         }
-      }
+      },
+      "key": [
+        "Waters",
+        "centering point"
+      ]
     },
     "img-3-q006": {
       "translation": {
@@ -830,7 +971,10 @@
           "2": "الجيوب lateral: 70–80 kVp.",
           "3": "عظم الأنف صغير وتعريضه أقل بهواي."
         }
-      }
+      },
+      "key": [
+        "75–80 kVp and 20–25 mAs"
+      ]
     },
     "img-3-q007": {
       "translation": {
@@ -850,7 +994,10 @@
           "2": "بالـ lateral الجيوب اليمنى واليسرى تتراكب.",
           "3": "Towne لخلف الجمجمة."
         }
-      }
+      },
+      "key": [
+        "best demonstrates the sinuses"
+      ]
     },
     "img-3-q008": {
       "translation": {
@@ -870,7 +1017,11 @@
           "2": "هذا Caldwell.",
           "3": "هذا SMV."
         }
-      }
+      },
+      "key": [
+        "lateral",
+        "patient position"
+      ]
     },
     "img-3-q009": {
       "translation": {
@@ -890,7 +1041,11 @@
           "2": "هاي لـ Caldwell.",
           "3": "هاي لـ Skull lateral."
         }
-      }
+      },
+      "key": [
+        "lateral",
+        "centering point"
+      ]
     },
     "img-3-q010": {
       "translation": {
@@ -910,7 +1065,10 @@
           "2": "Towne هو AP axial.",
           "3": "هذا للفك السفلي."
         }
-      }
+      },
+      "key": [
+        "PA axial"
+      ]
     },
     "img-3-q011": {
       "translation": {
@@ -930,7 +1088,11 @@
           "2": "هذا SMV.",
           "3": "هذا الـ lateral."
         }
-      }
+      },
+      "key": [
+        "Caldwell",
+        "patient position"
+      ]
     },
     "img-3-q012": {
       "translation": {
@@ -950,7 +1112,11 @@
           "2": "الأفقي بدون ميلان لـ Waters والـ lateral.",
           "3": "ماكو هيج زاوية بإسقاطات الجيوب."
         }
-      }
+      },
+      "key": [
+        "Caldwell",
+        "direction"
+      ]
     },
     "img-3-q013": {
       "translation": {
@@ -970,7 +1136,11 @@
           "1": "هاي للجيوب lateral.",
           "2": "هاي لـ Towne."
         }
-      }
+      },
+      "key": [
+        "Caldwell",
+        "centering point"
+      ]
     },
     "img-3-q014": {
       "translation": {
@@ -990,7 +1160,10 @@
           "2": "عظم الأنف تعريضه قليل، و Waters 75–80.",
           "3": "عظم الأنف ياخذ mAs قليل 5–10."
         }
-      }
+      },
+      "key": [
+        "70–80 kVp and 20–25 mAs"
+      ]
     },
     "img-3-q015": {
       "translation": {
@@ -1010,7 +1183,10 @@
           "2": "35×43 كبير كلش على الوجه.",
           "3": "180 مو المسافة المعتمدة هنا."
         }
-      }
+      },
+      "key": [
+        "SID and IR size"
+      ]
     },
     "img-3-q016": {
       "translation": {
@@ -1030,7 +1206,10 @@
           "2": "هاي للفك.",
           "3": "وصف عام، والمحاضرة حددت تجاويف الجيوب."
         }
-      }
+      },
+      "key": [
+        "Collimation"
+      ]
     },
     "img-3-q017": {
       "translation": {
@@ -1050,7 +1229,10 @@
           "2": "هذا Towne.",
           "3": "عظم الأنف إله إسقاط lateral خاص."
         }
-      }
+      },
+      "key": [
+        "Waters, sinuses lateral, and Caldwell"
+      ]
     },
     "img-3-q018": {
       "translation": {
@@ -1070,7 +1252,11 @@
           "2": "الأكانثيون لـ Waters.",
           "3": "هاي للجيوب lateral."
         }
-      }
+      },
+      "key": [
+        "Nasal bone lateral",
+        "centering point"
+      ]
     },
     "img-3-q019": {
       "translation": {
@@ -1090,7 +1276,11 @@
           "2": "عالي وما مذكور لعظم الأنف.",
           "3": "60–70 تشبه رقم kVp، وكـ mAs عالية كلش."
         }
-      }
+      },
+      "key": [
+        "nasal trauma",
+        "mAs"
+      ]
     },
     "img-3-q020": {
       "translation": {
@@ -1110,7 +1300,10 @@
           "2": "هاي للجمجمة كاملة.",
           "3": "هاي لـ TMJ."
         }
-      }
+      },
+      "key": [
+        "nasal bone lateral"
+      ]
     },
     "img-4-q001": {
       "translation": {
@@ -1126,7 +1319,10 @@
         "wrong": {
           "1": "العبارة صحيحة، لأن العين تصير بجهة خروج الأشعة مو دخولها."
         }
-      }
+      },
+      "key": [
+        "eye dose"
+      ]
     },
     "img-4-q002": {
       "translation": {
@@ -1142,7 +1338,10 @@
         "wrong": {
           "1": "العبارة صحيحة حسب المحاضرة، لأنه يغطي من المفصل للحنك."
         }
-      }
+      },
+      "key": [
+        "whole mandible"
+      ]
     },
     "img-4-q003": {
       "translation": {
@@ -1158,7 +1357,11 @@
         "wrong": {
           "0": "الـ OML العمودي للإسقاطات الأمامية، والـ lateral يعتمد على IPL."
         }
-      }
+      },
+      "key": [
+        "TMJ lateral",
+        "perpendicular"
+      ]
     },
     "img-4-q004": {
       "translation": {
@@ -1178,7 +1381,10 @@
           "2": "ما يستعمل كخط أساسي.",
           "3": "هذا مو خط وضعية معتمد."
         }
-      }
+      },
+      "key": [
+        "baseline for mandible"
+      ]
     },
     "img-4-q005": {
       "translation": {
@@ -1198,7 +1404,11 @@
           "2": "هذا TMJ lateral.",
           "3": "هذا Caldwell."
         }
-      }
+      },
+      "key": [
+        "Mandible PA",
+        "direction"
+      ]
     },
     "img-4-q006": {
       "translation": {
@@ -1218,7 +1428,10 @@
           "2": "هاي لـ Towne.",
           "3": "هاي لـ C1–C2 open mouth."
         }
-      }
+      },
+      "key": [
+        "PA mandible"
+      ]
     },
     "img-4-q007": {
       "translation": {
@@ -1238,7 +1451,10 @@
           "2": "هذا TMJ lateral.",
           "3": "هذا قريب لعظم الأنف."
         }
-      }
+      },
+      "key": [
+        "mandible PA"
+      ]
     },
     "img-4-q008": {
       "translation": {
@@ -1258,7 +1474,10 @@
           "2": "هذا SMV.",
           "3": "هذا nasal bone lateral."
         }
-      }
+      },
+      "key": [
+        "Mandible PA"
+      ]
     },
     "img-4-q009": {
       "translation": {
@@ -1278,7 +1497,10 @@
           "2": "35×43 للصدرية والقطنية.",
           "3": "مو من قيم الفك."
         }
-      }
+      },
+      "key": [
+        "SID and IR size"
+      ]
     },
     "img-4-q010": {
       "translation": {
@@ -1298,7 +1520,10 @@
           "1": "هاي لـ TMJ.",
           "2": "هاي للجيوب."
         }
-      }
+      },
+      "key": [
+        "Collimation"
+      ]
     },
     "img-4-q011": {
       "translation": {
@@ -1318,7 +1543,10 @@
           "2": "بس Cranial باتجاه الراس.",
           "3": "ما إلهم علاقة بيمين ويسار."
         }
-      }
+      },
+      "key": [
+        "Cranial and caudal"
+      ]
     },
     "img-4-q012": {
       "translation": {
@@ -1338,7 +1566,10 @@
           "2": "هذا PA عادي.",
           "3": "هذا SMV."
         }
-      }
+      },
+      "key": [
+        "axiolateral oblique"
+      ]
     },
     "img-4-q013": {
       "translation": {
@@ -1358,7 +1589,11 @@
           "1": "هذا للإسقاطات الأمامية.",
           "2": "هذا Waters."
         }
-      }
+      },
+      "key": [
+        "lateral oblique",
+        "patient position"
+      ]
     },
     "img-4-q014": {
       "translation": {
@@ -1378,7 +1613,11 @@
           "2": "هذا mandible PA.",
           "3": "هذا Caldwell."
         }
-      }
+      },
+      "key": [
+        "lateral oblique",
+        "direction"
+      ]
     },
     "img-4-q015": {
       "translation": {
@@ -1398,7 +1637,11 @@
           "2": "هاي لـ TMJ lateral.",
           "3": "هاي لـ Caldwell و Skull AP."
         }
-      }
+      },
+      "key": [
+        "lateral oblique",
+        "centering point"
+      ]
     },
     "img-4-q016": {
       "translation": {
@@ -1418,7 +1661,10 @@
           "2": "TMJ: 70–80 kVp و 16 mAs.",
           "3": "Waters: 75–80 kVp و 20–25 mAs."
         }
-      }
+      },
+      "key": [
+        "65 kVp and 16 mAs"
+      ]
     },
     "img-4-q017": {
       "translation": {
@@ -1438,7 +1684,10 @@
           "1": "الجيب الفكي فوق وبعيد عن الزاوية.",
           "2": "صح بس ناقص، الفقرات العنقية هم."
         }
-      }
+      },
+      "key": [
+        "must not overlap"
+      ]
     },
     "img-4-q018": {
       "translation": {
@@ -1458,7 +1707,10 @@
           "2": "هذا إله إسقاطات العنق.",
           "3": "هذا SMV أو CT."
         }
-      }
+      },
+      "key": [
+        "indications"
+      ]
     },
     "img-4-q019": {
       "translation": {
@@ -1478,7 +1730,10 @@
           "2": "هذا لكسور الأنف.",
           "3": "هذا لـ C1–C2."
         }
-      }
+      },
+      "key": [
+        "condylar head fracture"
+      ]
     },
     "img-4-q020": {
       "translation": {
@@ -1498,7 +1753,11 @@
           "2": "15° caudal لـ Caldwell.",
           "3": "بدون ميلان يتراكب المفصلين."
         }
-      }
+      },
+      "key": [
+        "TMJ lateral",
+        "direction"
+      ]
     },
     "img-4-q021": {
       "translation": {
@@ -1518,7 +1777,11 @@
           "2": "هاي لعظم الأنف.",
           "3": "هاي قريبة للـ lateral oblique."
         }
-      }
+      },
+      "key": [
+        "TMJ lateral",
+        "centering point"
+      ]
     },
     "img-4-q022": {
       "translation": {
@@ -1538,7 +1801,10 @@
           "2": "ما موجود بهذا المعنى.",
           "3": "اسم مركب وما إله أصل."
         }
-      }
+      },
+      "key": [
+        "EAM"
+      ]
     },
     "img-4-q023": {
       "translation": {
@@ -1558,7 +1824,10 @@
           "2": "نفس الـ mAs بس 65 kVp.",
           "3": "عظم الأنف 5–10 mAs."
         }
-      }
+      },
+      "key": [
+        "70–80 kVp and 16 mAs"
+      ]
     },
     "img-4-q024": {
       "translation": {
@@ -1578,7 +1847,10 @@
           "2": "هاي لإسقاطات الفك.",
           "3": "هاي للجيوب."
         }
-      }
+      },
+      "key": [
+        "TMJ lateral"
+      ]
     },
     "img-4-q025": {
       "translation": {
@@ -1598,7 +1870,10 @@
           "1": "ناقص، لازم المفتوح هم.",
           "3": "هذا mandible PA أو lateral oblique."
         }
-      }
+      },
+      "key": [
+        "TMJ lateral"
+      ]
     },
     "img-4-q026": {
       "translation": {
@@ -1618,7 +1893,10 @@
           "2": "هذا بالحوض.",
           "3": "هاي بالجهاز البولي."
         }
-      }
+      },
+      "key": [
+        "open and closed mouth"
+      ]
     },
     "img-5-q001": {
       "translation": {
@@ -1634,7 +1912,11 @@
         "wrong": {
           "0": "كاسيت العنق 18×24 وهو أصغر من 24×30 مال الجمجمة."
         }
-      }
+      },
+      "key": [
+        "cassette size",
+        "larger than"
+      ]
     },
     "img-5-q002": {
       "translation": {
@@ -1650,7 +1932,10 @@
         "wrong": {
           "0": "الأفقية تخص الـ lateral والـ trauma والـ swimmer's مو الـ AP."
         }
-      }
+      },
+      "key": [
+        "horizontal beam"
+      ]
     },
     "img-5-q003": {
       "translation": {
@@ -1666,7 +1951,10 @@
         "wrong": {
           "1": "العبارة صحيحة، الأنسجة الرخوة مهمة بالتشخيص ولازم تبين."
         }
-      }
+      },
+      "key": [
+        "soft tissue of the neck"
+      ]
     },
     "img-5-q004": {
       "translation": {
@@ -1682,7 +1970,10 @@
         "wrong": {
           "1": "العبارة صحيحة، التمركز على الغضروف الدرقي."
         }
-      }
+      },
+      "key": [
+        "thyroid cartilage"
+      ]
     },
     "img-5-q005": {
       "translation": {
@@ -1702,7 +1993,10 @@
           "2": "الصدرية 12 على عدد أزواج الأضلاع.",
           "3": "الأعصاب العنقية 8، بس الفقرات 7."
         }
-      }
+      },
+      "key": [
+        "cervical, thoracic, and lumbar"
+      ]
     },
     "img-5-q006": {
       "translation": {
@@ -1722,7 +2016,10 @@
           "2": "النتوء السني بالـ C2 مو C1.",
           "3": "القذال عظم بالجمجمة مو فقرة."
         }
-      }
+      },
+      "key": [
+        "odontoid process"
+      ]
     },
     "img-5-q007": {
       "translation": {
@@ -1742,7 +2039,10 @@
           "2": "الـ lateral يحتاج 150 حتى يقل التكبير.",
           "3": "180 مو معتمدة هنا."
         }
-      }
+      },
+      "key": [
+        "AP views vs lateral and oblique views"
+      ]
     },
     "img-5-q008": {
       "translation": {
@@ -1762,7 +2062,11 @@
           "2": "هذا SMV للجمجمة.",
           "3": "مو من وضعيات العنق المعتمدة."
         }
-      }
+      },
+      "key": [
+        "open-mouth",
+        "patient position"
+      ]
     },
     "img-5-q009": {
       "translation": {
@@ -1782,7 +2086,10 @@
           "2": "هذا لـ Skull AP.",
           "3": "هذا قريب للـ AP axial C3–C7."
         }
-      }
+      },
+      "key": [
+        "open-mouth"
+      ]
     },
     "img-5-q010": {
       "translation": {
@@ -1802,7 +2109,10 @@
           "1": "الـ swimmer's: 80–90 kVp و 120–150 mAs.",
           "2": "الـ lateral erect: 50–75 kVp و 20–40 mAs."
         }
-      }
+      },
+      "key": [
+        "70–75 kVp and 8–12 mAs"
+      ]
     },
     "img-5-q011": {
       "translation": {
@@ -1822,7 +2132,10 @@
           "2": "هذا الـ posterior oblique.",
           "3": "هاي تبين بالـ lateral."
         }
-      }
+      },
+      "key": [
+        "open-mouth"
+      ]
     },
     "img-5-q012": {
       "translation": {
@@ -1842,7 +2155,10 @@
           "2": "هذا الـ swimmer's.",
           "3": "هذا الـ oblique."
         }
-      }
+      },
+      "key": [
+        "AP axial C3–C7"
+      ]
     },
     "img-5-q013": {
       "translation": {
@@ -1862,7 +2178,10 @@
           "2": "ماكو 30° caudal بالعنق.",
           "3": "نص الرقبة للـ oblique، والميلان بيه cephalad."
         }
-      }
+      },
+      "key": [
+        "AP C3–C7"
+      ]
     },
     "img-5-q014": {
       "translation": {
@@ -1882,7 +2201,10 @@
           "2": "الـ erect 20–40 mAs والـ oblique 12–16 mAs.",
           "3": "الاثنين الـ mAs مالهم عالي."
         }
-      }
+      },
+      "key": [
+        "65–75 kVp and 8–12 mAs"
+      ]
     },
     "img-5-q015": {
       "translation": {
@@ -1902,7 +2224,10 @@
           "2": "هاي للـ oblique.",
           "3": "هذا SMV."
         }
-      }
+      },
+      "key": [
+        "AP axial (C3–C7)"
+      ]
     },
     "img-5-q016": {
       "translation": {
@@ -1922,7 +2247,11 @@
           "2": "هذا الـ oblique.",
           "3": "مو من وضعيات العنق."
         }
-      }
+      },
+      "key": [
+        "lateral erect",
+        "patient position"
+      ]
     },
     "img-5-q017": {
       "translation": {
@@ -1942,7 +2271,10 @@
           "2": "بالعكس، نريدها تنزل.",
           "3": "ما إله علاقة بالتعريض."
         }
-      }
+      },
+      "key": [
+        "hold weights"
+      ]
     },
     "img-5-q018": {
       "translation": {
@@ -1962,7 +2294,10 @@
           "2": "هاي بنص الرقبة.",
           "3": "هاي بأعلى الرقبة."
         }
-      }
+      },
+      "key": [
+        "elevated shoulders"
+      ]
     },
     "img-5-q019": {
       "translation": {
@@ -1982,7 +2317,10 @@
           "2": "هاي الزاوية مو للعنق.",
           "3": "هاي للـ posterior oblique."
         }
-      }
+      },
+      "key": [
+        "lateral erect, trauma, and swimmer's"
+      ]
     },
     "img-5-q020": {
       "translation": {
@@ -2002,7 +2340,11 @@
           "1": "هاي للـ AP axial.",
           "2": "هاي للـ open-mouth."
         }
-      }
+      },
+      "key": [
+        "lateral erect",
+        "centering point"
+      ]
     },
     "img-5-q021": {
       "translation": {
@@ -2022,7 +2364,10 @@
           "2": "الـ open-mouth: 70–75 kVp و 8–12 mAs.",
           "3": "الـ oblique: 65–75 kVp و 12–16 mAs."
         }
-      }
+      },
+      "key": [
+        "50–75 kVp and 20–40 mAs"
+      ]
     },
     "img-5-q022": {
       "translation": {
@@ -2042,7 +2387,10 @@
           "2": "الأنبوب يوصل عادي.",
           "3": "أكو سبب، هو التكبير."
         }
-      }
+      },
+      "key": [
+        "150 cm"
+      ]
     },
     "img-5-q023": {
       "translation": {
@@ -2062,7 +2410,10 @@
           "2": "هذا للصدرية والقطنية.",
           "3": "هاي collimation الـ open-mouth."
         }
-      }
+      },
+      "key": [
+        "trauma and swimmer's"
+      ]
     },
     "img-5-q024": {
       "translation": {
@@ -2082,7 +2433,10 @@
           "2": "هذا الـ open-mouth.",
           "3": "أكو سبب، هو سلامة المريض."
         }
-      }
+      },
+      "key": [
+        "lateral supine (trauma)"
+      ]
     },
     "img-5-q025": {
       "translation": {
@@ -2102,7 +2456,10 @@
           "2": "التكبير يعتمد على المسافات مو على الحركة.",
           "3": "بالعكس، التأثير خطير كلش."
         }
-      }
+      },
+      "key": [
+        "suspected cervical fracture"
+      ]
     },
     "img-5-q026": {
       "translation": {
@@ -2122,7 +2479,10 @@
           "2": "هذا الـ lateral erect.",
           "3": "هذا للـ sacrum والـ coccyx الجانبي."
         }
-      }
+      },
+      "key": [
+        "lateral supine (trauma view)"
+      ]
     },
     "img-5-q027": {
       "translation": {
@@ -2142,7 +2502,10 @@
           "2": "المصاب ما نقلبه على بطنه، والـ 45° للـ oblique.",
           "3": "مريض الإصابة ما نوكفه."
         }
-      }
+      },
+      "key": [
+        "patient position"
+      ]
     },
     "img-5-q028": {
       "translation": {
@@ -2162,7 +2525,11 @@
           "2": "هاي للـ open-mouth.",
           "3": "هاي للـ AP axial."
         }
-      }
+      },
+      "key": [
+        "Swimmer's",
+        "centering point"
+      ]
     },
     "img-5-q029": {
       "translation": {
@@ -2182,7 +2549,11 @@
           "2": "هذا الـ trauma lateral.",
           "3": "أرقام الـ kVp والـ mAs مقلوبة."
         }
-      }
+      },
+      "key": [
+        "swimmer's",
+        "why is it high"
+      ]
     },
     "img-5-q030": {
       "translation": {
@@ -2202,7 +2573,10 @@
           "2": "هذا لـ C1–C2 وبدون تدوير.",
           "3": "هذا لـ C7–T1."
         }
-      }
+      },
+      "key": [
+        "intervertebral foramina"
+      ]
     },
     "img-5-q031": {
       "translation": {
@@ -2222,7 +2596,11 @@
           "1": "هذا الـ AP axial.",
           "2": "هذا الـ lateral."
         }
-      }
+      },
+      "key": [
+        "posterior oblique",
+        "direction"
+      ]
     },
     "img-5-q032": {
       "translation": {
@@ -2242,7 +2620,11 @@
           "2": "هاي للـ open-mouth.",
           "3": "هاي للـ swimmer's."
         }
-      }
+      },
+      "key": [
+        "posterior oblique",
+        "centering point"
+      ]
     },
     "img-5-q033": {
       "translation": {
@@ -2262,7 +2644,10 @@
           "2": "هذا الـ swimmer's.",
           "3": "هذا الـ open-mouth."
         }
-      }
+      },
+      "key": [
+        "cervical posterior oblique"
+      ]
     },
     "img-5-q034": {
       "translation": {
@@ -2282,7 +2667,10 @@
           "2": "هاي للجمجمة.",
           "3": "وصف عام، والمحاضرة حددت العنق كله."
         }
-      }
+      },
+      "key": [
+        "Collimation"
+      ]
     },
     "img-6-q001": {
       "translation": {
@@ -2298,7 +2686,10 @@
         "wrong": {
           "0": "72 inch مو مطلوبة هنا، المعتمد 100 سم."
         }
-      }
+      },
+      "key": [
+        "72 inches"
+      ]
     },
     "img-6-q002": {
       "translation": {
@@ -2314,7 +2705,10 @@
         "wrong": {
           "1": "العبارة صحيحة، وإذا اختلفت المسافة فأكو دوران أو جنف."
         }
-      }
+      },
+      "key": [
+        "equidistant"
+      ]
     },
     "img-6-q003": {
       "translation": {
@@ -2330,7 +2724,10 @@
         "wrong": {
           "0": "بالـ AP انحناء الصدر يسد مسافات الأقراص، فالـ lateral هو الأفضل."
         }
-      }
+      },
+      "key": [
+        "Disc height"
+      ]
     },
     "img-6-q004": {
       "translation": {
@@ -2346,7 +2743,10 @@
         "wrong": {
           "0": "الجزء الأول صح، بس الإيدين لازم تكون مرفوعة مو على الجنب."
         }
-      }
+      },
+      "key": [
+        "arms at sides"
+      ]
     },
     "img-6-q005": {
       "translation": {
@@ -2362,7 +2762,10 @@
         "wrong": {
           "1": "العبارة صحيحة، إذا بقت الإيدين جوه تغطي الفقرات."
         }
-      }
+      },
+      "key": [
+        "raised overhead"
+      ]
     },
     "img-6-q006": {
       "translation": {
@@ -2378,7 +2781,10 @@
         "wrong": {
           "1": "العبارة صحيحة، الأكتاف تغطي الفقرات العليا."
         }
-      }
+      },
+      "key": [
+        "upper 2–3 vertebrae"
+      ]
     },
     "img-6-q007": {
       "translation": {
@@ -2394,7 +2800,10 @@
         "wrong": {
           "0": "الـ oblique مو من الفحص الروتيني للصدرية."
         }
-      }
+      },
+      "key": [
+        "routine"
+      ]
     },
     "img-6-q008": {
       "translation": {
@@ -2414,7 +2823,11 @@
           "2": "هذا oblique.",
           "3": "هذا PA مو AP."
         }
-      }
+      },
+      "key": [
+        "Thoracic spine AP",
+        "patient position"
+      ]
     },
     "img-6-q009": {
       "translation": {
@@ -2434,7 +2847,10 @@
           "2": "هاي زاوية الـ sacrum.",
           "3": "هاي زاوية الـ coccyx."
         }
-      }
+      },
+      "key": [
+        "AP and lateral"
+      ]
     },
     "img-6-q010": {
       "translation": {
@@ -2454,7 +2870,11 @@
           "2": "هاي للعنق الجانبي.",
           "3": "هاي للقطنية."
         }
-      }
+      },
+      "key": [
+        "Thoracic spine AP",
+        "centering point"
+      ]
     },
     "img-6-q011": {
       "translation": {
@@ -2474,7 +2894,10 @@
           "2": "هذا العنق lateral erect.",
           "3": "هذا قريب لتعريض الـ coccyx AP."
         }
-      }
+      },
+      "key": [
+        "thoracic spine AP"
+      ]
     },
     "img-6-q012": {
       "translation": {
@@ -2494,7 +2917,10 @@
           "2": "هذا للـ sacrum والـ coccyx.",
           "3": "هذا للـ open-mouth."
         }
-      }
+      },
+      "key": [
+        "IR size and collimation"
+      ]
     },
     "img-6-q013": {
       "translation": {
@@ -2514,7 +2940,10 @@
           "2": "لازم أعلى من هذا المستوى.",
           "3": "هذا أوطأ من المطلوب."
         }
-      }
+      },
+      "key": [
+        "top of cassette"
+      ]
     },
     "img-6-q014": {
       "translation": {
@@ -2534,7 +2963,10 @@
           "1": "هذا القطني.",
           "3": "ناقصة، لازم تشمل C7 و L1."
         }
-      }
+      },
+      "key": [
+        "vertebrae from"
+      ]
     },
     "img-6-q015": {
       "translation": {
@@ -2554,7 +2986,10 @@
           "2": "تبين أكثر من النتوء المستعرض.",
           "3": "الأضلاع تبين بس مو وحدها."
         }
-      }
+      },
+      "key": [
+        "AP thoracic spine"
+      ]
     },
     "img-6-q016": {
       "translation": {
@@ -2574,7 +3009,10 @@
           "2": "هذا يبين بالـ oblique القطني.",
           "3": "الطبيعي تكون متساوية."
         }
-      }
+      },
+      "key": [
+        "unequal distances"
+      ]
     },
     "img-6-q017": {
       "translation": {
@@ -2594,7 +3032,11 @@
           "1": "هاي للعنق.",
           "2": "هاي للقطني."
         }
-      }
+      },
+      "key": [
+        "lateral",
+        "centering point"
+      ]
     },
     "img-6-q018": {
       "translation": {
@@ -2614,7 +3056,10 @@
           "2": "القطني AP: 70–80 kVp و 40–60 mAs.",
           "3": "العنق: 50–75 kVp و 20–40 mAs."
         }
-      }
+      },
+      "key": [
+        "80–100 kVp and 40–80 mAs"
+      ]
     },
     "img-6-q019": {
       "translation": {
@@ -2634,7 +3079,10 @@
           "2": "هاي تبين بالـ AP.",
           "3": "أكو سبب مهم، هو الاصطفاف."
         }
-      }
+      },
+      "key": [
+        "lateral direction"
+      ]
     },
     "img-6-q020": {
       "translation": {
@@ -2654,7 +3102,10 @@
           "2": "هاي أجزاء الفك السفلي.",
           "3": "مو خطوط اصطفاف."
         }
-      }
+      },
+      "key": [
+        "3 columns"
+      ]
     },
     "img-6-q021": {
       "translation": {
@@ -2674,7 +3125,10 @@
           "2": "هذا بالقطني oblique.",
           "3": "هاي بالقطني AP والـ sacrum."
         }
-      }
+      },
+      "key": [
+        "Thoracic lateral"
+      ]
     },
     "img-6-q022": {
       "translation": {
@@ -2694,7 +3148,10 @@
           "2": "مو هذا السبب المعتمد.",
           "3": "الأقراص نفسها مو مايلة، الانحناء هو السبب."
         }
-      }
+      },
+      "key": [
+        "not open"
+      ]
     },
     "img-6-q023": {
       "translation": {
@@ -2714,7 +3171,10 @@
           "2": "الـ oblique مو للكسر الانضغاطي.",
           "3": "يبين بالـ lateral."
         }
-      }
+      },
+      "key": [
+        "Compression fracture"
+      ]
     },
     "img-6-q024": {
       "translation": {
@@ -2734,7 +3194,10 @@
           "2": "زيادة OID تكبر الصورة.",
           "3": "أكو قاعدة واضحة للتكبير."
         }
-      }
+      },
+      "key": [
+        "reduce magnification"
+      ]
     },
     "img-6-q025": {
       "translation": {
@@ -2754,7 +3217,10 @@
           "2": "هذا يزيد التكبير.",
           "3": "هذا هم يزيد التكبير."
         }
-      }
+      },
+      "key": [
+        "sharpest, true-size"
+      ]
     },
     "img-6-q026": {
       "translation": {
@@ -2774,7 +3240,10 @@
           "2": "هاي هم أفقية.",
           "3": "جوه الطاولة تكون الحزمة لفوق مو جانبية."
         }
-      }
+      },
+      "key": [
+        "Vertical beam"
+      ]
     },
     "img-6-q027": {
       "translation": {
@@ -2794,7 +3263,10 @@
           "1": "هاي الأفقية.",
           "3": "هاي هم أفقية."
         }
-      }
+      },
+      "key": [
+        "Vertical beam"
+      ]
     },
     "img-6-q028": {
       "translation": {
@@ -2814,7 +3286,10 @@
           "1": "هاي عمودية.",
           "3": "هاي عمودية."
         }
-      }
+      },
+      "key": [
+        "Horizontal beam"
+      ]
     },
     "img-6-q029": {
       "translation": {
@@ -2834,7 +3309,10 @@
           "2": "نايم، فالحزمة عمودية.",
           "3": "نايم، والحزمة من فوق وية ميلان."
         }
-      }
+      },
+      "key": [
+        "horizontal beam"
+      ]
     },
     "img-7-q001": {
       "translation": {
@@ -2850,7 +3328,11 @@
         "wrong": {
           "1": "العبارة صحيحة، العجز أكبر بس فقراته ملتحمة ومو متحركة."
         }
-      }
+      },
+      "key": [
+        "L5",
+        "largest movable"
+      ]
     },
     "img-7-q002": {
       "translation": {
@@ -2866,7 +3348,10 @@
         "wrong": {
           "1": "العبارة صحيحة، فقرات العجز ملتحمة بالبالغ."
         }
-      }
+      },
+      "key": [
+        "fused and immovable"
+      ]
     },
     "img-7-q003": {
       "translation": {
@@ -2882,7 +3367,10 @@
         "wrong": {
           "0": "بالشهيق ينزل الحجاب ويضغط الأحشاء على المنطقة، لهذا نختار الزفير."
         }
-      }
+      },
+      "key": [
+        "deep inspiration"
+      ]
     },
     "img-7-q004": {
       "translation": {
@@ -2898,7 +3386,10 @@
         "wrong": {
           "1": "العبارة صحيحة، المسافة المعتمدة 100 سم."
         }
-      }
+      },
+      "key": [
+        "100 cm"
+      ]
     },
     "img-7-q005": {
       "translation": {
@@ -2914,7 +3405,10 @@
         "wrong": {
           "1": "العبارة صحيحة، المريض نايم والأشعة تنزل من فوق."
         }
-      }
+      },
+      "key": [
+        "vertical beam"
+      ]
     },
     "img-7-q006": {
       "translation": {
@@ -2930,7 +3424,10 @@
         "wrong": {
           "1": "العبارة صحيحة، الحماية مطلوبة إذا ما تغطي المنطقة."
         }
-      }
+      },
+      "key": [
+        "Gonadal shielding"
+      ]
     },
     "img-7-q007": {
       "translation": {
@@ -2946,7 +3443,10 @@
         "wrong": {
           "1": "العبارة صحيحة، التضييق يقلل الجرعة ويحسن الصورة."
         }
-      }
+      },
+      "key": [
+        "reduce dose"
+      ]
     },
     "img-7-q008": {
       "translation": {
@@ -2962,7 +3462,11 @@
         "wrong": {
           "1": "العبارة صحيحة، المدى من T12 للمفاصل العجزية الحرقفية."
         }
-      }
+      },
+      "key": [
+        "T12",
+        "sacro-iliac joints"
+      ]
     },
     "img-7-q009": {
       "translation": {
@@ -2978,7 +3482,10 @@
         "wrong": {
           "0": "بالـ lateral العضلتين تتراكب، فنشوفهم بالـ AP."
         }
-      }
+      },
+      "key": [
+        "psoas shadows"
+      ]
     },
     "img-7-q010": {
       "translation": {
@@ -2994,7 +3501,10 @@
         "wrong": {
           "1": "العبارة صحيحة، الـ AP بس هو الأقل (40–60 mAs)."
         }
-      }
+      },
+      "key": [
+        "60–80 mAs"
+      ]
     },
     "img-7-q011": {
       "translation": {
@@ -3010,7 +3520,10 @@
         "wrong": {
           "1": "العبارة صحيحة، الجهة القريبة هي اللي تبين."
         }
-      }
+      },
+      "key": [
+        "side closer to the film"
+      ]
     },
     "img-7-q012": {
       "translation": {
@@ -3026,7 +3539,10 @@
         "wrong": {
           "1": "العبارة صحيحة، الكسر spondylolysis والانزلاق بعده spondylolisthesis."
         }
-      }
+      },
+      "key": [
+        "pars fracture"
+      ]
     },
     "img-7-q013": {
       "translation": {
@@ -3042,7 +3558,10 @@
         "wrong": {
           "0": "30° للذكور، والإناث 35° لأن زاوية العجز عدهم أكبر."
         }
-      }
+      },
+      "key": [
+        "female"
+      ]
     },
     "img-7-q014": {
       "translation": {
@@ -3062,7 +3581,11 @@
           "2": "هذا oblique.",
           "3": "هذا PA."
         }
-      }
+      },
+      "key": [
+        "Lumbar spine AP",
+        "patient position"
+      ]
     },
     "img-7-q015": {
       "translation": {
@@ -3082,7 +3605,11 @@
           "2": "هاي للـ coccyx AP.",
           "3": "هاي للصدري lateral."
         }
-      }
+      },
+      "key": [
+        "Lumbar spine AP",
+        "centering point"
+      ]
     },
     "img-7-q016": {
       "translation": {
@@ -3102,7 +3629,10 @@
           "2": "الـ oblique: 60–80 mAs.",
           "3": "الصدري lateral: 80–100 kVp و 40–80 mAs."
         }
-      }
+      },
+      "key": [
+        "70–80 kVp and 40–60 mAs"
+      ]
     },
     "img-7-q017": {
       "translation": {
@@ -3122,7 +3652,10 @@
           "1": "هذا يساوي 24 × 30 سم.",
           "2": "هذا يساوي تقريباً 18 × 24 سم."
         }
-      }
+      },
+      "key": [
+        "35 × 43 cm"
+      ]
     },
     "img-7-q018": {
       "translation": {
@@ -3142,7 +3675,10 @@
           "2": "المعنى قريب، بس الجواب المعتمد محدد بـ T12.",
           "3": "زايد وما إله داعي."
         }
-      }
+      },
+      "key": [
+        "collimation"
+      ]
     },
     "img-7-q019": {
       "translation": {
@@ -3162,7 +3698,10 @@
           "2": "هاي بالـ lateral.",
           "3": "ما إلها علاقة."
         }
-      }
+      },
+      "key": [
+        "AP lumbar"
+      ]
     },
     "img-7-q020": {
       "translation": {
@@ -3182,7 +3721,10 @@
           "2": "الكسر أو الورم ممكن يغير شكلها.",
           "3": "هذا يبين بالـ oblique."
         }
-      }
+      },
+      "key": [
+        "symmetrical pedicles"
+      ]
     },
     "img-7-q021": {
       "translation": {
@@ -3202,7 +3744,10 @@
           "2": "الـ oblique للـ pars والمفاصل.",
           "3": "ما تبين بالصدر."
         }
-      }
+      },
+      "key": [
+        "Psoas margins"
+      ]
     },
     "img-7-q022": {
       "translation": {
@@ -3222,7 +3767,11 @@
           "2": "هذا الـ oblique.",
           "3": "هذا للعنق lateral."
         }
-      }
+      },
+      "key": [
+        "lateral",
+        "patient position"
+      ]
     },
     "img-7-q023": {
       "translation": {
@@ -3242,7 +3791,11 @@
           "2": "هاي للصدري lateral.",
           "3": "هاي للـ coccyx AP."
         }
-      }
+      },
+      "key": [
+        "lateral",
+        "centering point"
+      ]
     },
     "img-7-q024": {
       "translation": {
@@ -3262,7 +3815,10 @@
           "2": "هذا الصدري lateral.",
           "3": "هذا قريب للـ coccyx."
         }
-      }
+      },
+      "key": [
+        "lumbar spine lateral"
+      ]
     },
     "img-7-q025": {
       "translation": {
@@ -3282,7 +3838,10 @@
           "2": "هذا الـ oblique.",
           "3": "أكو سبب مهم."
         }
-      }
+      },
+      "key": [
+        "lumbar lateral"
+      ]
     },
     "img-7-q026": {
       "translation": {
@@ -3302,7 +3861,10 @@
           "2": "هاي بالـ AP.",
           "3": "هذا بالـ oblique."
         }
-      }
+      },
+      "key": [
+        "lumbar lateral"
+      ]
     },
     "img-7-q027": {
       "translation": {
@@ -3322,7 +3884,10 @@
           "2": "هذا بالوجه.",
           "3": "هذا بالفك."
         }
-      }
+      },
+      "key": [
+        "Besides spondylolisthesis"
+      ]
     },
     "img-7-q028": {
       "translation": {
@@ -3342,7 +3907,10 @@
           "2": "مو للقطنية.",
           "3": "الـ AP ما يبين الانزلاق لكدام."
         }
-      }
+      },
+      "key": [
+        "Spondylolisthesis"
+      ]
     },
     "img-7-q029": {
       "translation": {
@@ -3362,7 +3930,10 @@
           "2": "هاي زوايا الـ sacrum والـ coccyx.",
           "3": "الاتجاه cephalad مو caudal."
         }
-      }
+      },
+      "key": [
+        "males vs females"
+      ]
     },
     "img-7-q030": {
       "translation": {
@@ -3382,7 +3953,10 @@
           "1": "مو الجواب المعتمد بالمحاضرة.",
           "2": "زاوية كبيرة وما تستعمل هنا."
         }
-      }
+      },
+      "key": [
+        "L5-S1 lateral spot"
+      ]
     },
     "img-7-q031": {
       "translation": {
@@ -3402,7 +3976,10 @@
           "2": "البنية تأثر فلازم نعدل.",
           "3": "المسافة تبقى 100 سم."
         }
-      }
+      },
+      "key": [
+        "hypersthenic"
+      ]
     },
     "img-7-q032": {
       "translation": {
@@ -3422,7 +3999,11 @@
           "2": "15° قليلة.",
           "3": "بدون دوران ماكو oblique."
         }
-      }
+      },
+      "key": [
+        "oblique",
+        "patient position"
+      ]
     },
     "img-7-q033": {
       "translation": {
@@ -3442,7 +4023,11 @@
           "2": "هاي للـ sacrum lateral.",
           "3": "هاي للصدري AP."
         }
-      }
+      },
+      "key": [
+        "oblique",
+        "centering point"
+      ]
     },
     "img-7-q034": {
       "translation": {
@@ -3462,7 +4047,10 @@
           "1": "الـ lateral يبين التقعر والانزلاق.",
           "3": "مو بالصدرية."
         }
-      }
+      },
+      "key": [
+        "Scottie dog"
+      ]
     },
     "img-7-q035": {
       "translation": {
@@ -3482,7 +4070,10 @@
           "2": "الرجل الأمامية هي النتوء المفصلي السفلي.",
           "3": "العين هي الـ pedicle."
         }
-      }
+      },
+      "key": [
+        "superior articular process"
+      ]
     },
     "img-7-q036": {
       "translation": {
@@ -3502,7 +4093,10 @@
           "2": "التحدب بالصدري lateral.",
           "3": "أكو سبب، هو الـ pars."
         }
-      }
+      },
+      "key": [
+        "oblique"
+      ]
     },
     "img-7-q037": {
       "translation": {
@@ -3522,7 +4116,10 @@
           "2": "النتوء الشوكي من ورا.",
           "3": "القرص غضروف مو عظم."
         }
-      }
+      },
+      "key": [
+        "Pars interarticularis"
+      ]
     },
     "img-7-q038": {
       "translation": {
@@ -3542,7 +4139,10 @@
           "2": "العجز أوطأ من هاي المنطقة.",
           "3": "يختفي، ولهذا نسوي oblique."
         }
-      }
+      },
+      "key": [
+        "pars hidden"
+      ]
     },
     "img-7-q039": {
       "translation": {
@@ -3562,7 +4162,10 @@
           "2": "التقعر بالـ lateral.",
           "3": "هدفه الـ pars والمفاصل الوجيهية."
         }
-      }
+      },
+      "key": [
+        "lumbar oblique"
+      ]
     },
     "img-7-q040": {
       "translation": {
@@ -3582,7 +4185,10 @@
           "2": "أكثر المرضى عدهم ألم.",
           "3": "ما إله علاقة."
         }
-      }
+      },
+      "key": [
+        "pars breaks"
+      ]
     },
     "img-7-q041": {
       "translation": {
@@ -3602,7 +4208,10 @@
           "2": "الجنف ميلان جانبي.",
           "3": "هذا مشكلة بالقرص مو التحام."
         }
-      }
+      },
+      "key": [
+        "bamboo spine"
+      ]
     },
     "img-8-q001": {
       "translation": {
@@ -3618,7 +4227,10 @@
         "wrong": {
           "1": "العبارة صحيحة، هذا موقع العجز بالضبط."
         }
-      }
+      },
+      "key": [
+        "L5 superiorly and coccyx inferiorly"
+      ]
     },
     "img-8-q002": {
       "translation": {
@@ -3634,7 +4246,10 @@
         "wrong": {
           "0": "الموجود بالقناة العجزية جذور أعصاب مو الحبل الشوكي."
         }
-      }
+      },
+      "key": [
+        "spinal cord"
+      ]
     },
     "img-8-q003": {
       "translation": {
@@ -3650,7 +4265,10 @@
         "wrong": {
           "1": "العبارة صحيحة، هاي الوضعية المعتمدة."
         }
-      }
+      },
+      "key": [
+        "arrested expiration"
+      ]
     },
     "img-8-q004": {
       "translation": {
@@ -3666,7 +4284,10 @@
         "wrong": {
           "0": "الـ coccyx زاويته caudal أصلاً مو cephalad."
         }
-      }
+      },
+      "key": [
+        "more cephalad angle"
+      ]
     },
     "img-8-q005": {
       "translation": {
@@ -3682,7 +4303,10 @@
         "wrong": {
           "1": "العبارة صحيحة، ولهذا نخلي مخدة بين الركبتين."
         }
-      }
+      },
+      "key": [
+        "Over-rotation"
+      ]
     },
     "img-8-q006": {
       "translation": {
@@ -3698,7 +4322,10 @@
         "wrong": {
           "1": "العبارة صحيحة، الفصل يعطي تفاصيل أحسن."
         }
-      }
+      },
+      "key": [
+        "separately"
+      ]
     },
     "img-8-q007": {
       "translation": {
@@ -3718,7 +4345,10 @@
           "2": "هذا للـ lateral.",
           "3": "الفحص يتاخذ على الطاولة."
         }
-      }
+      },
+      "key": [
+        "AP Axial Sacrum"
+      ]
     },
     "img-8-q008": {
       "translation": {
@@ -3738,7 +4368,10 @@
           "2": "هذا oblique.",
           "3": "الـ 15° للأشعة مو للمريض."
         }
-      }
+      },
+      "key": [
+        "MSP"
+      ]
     },
     "img-8-q009": {
       "translation": {
@@ -3758,7 +4391,10 @@
           "2": "ما نريد تكبير.",
           "3": "أكو سبب، هو الحركة."
         }
-      }
+      },
+      "key": [
+        "suspend respiration"
+      ]
     },
     "img-8-q010": {
       "translation": {
@@ -3778,7 +4414,10 @@
           "2": "العمودي يقصر العجز.",
           "3": "الأفقي لحالات trauma الجانبية."
         }
-      }
+      },
+      "key": [
+        "AP Axial Sacrum"
+      ]
     },
     "img-8-q011": {
       "translation": {
@@ -3798,7 +4437,10 @@
           "2": "أكو سبب واضح.",
           "3": "الـ coccyx زاويته 10° caudal."
         }
-      }
+      },
+      "key": [
+        "15° cephalad"
+      ]
     },
     "img-8-q012": {
       "translation": {
@@ -3818,7 +4460,10 @@
           "2": "الـ coccyx إله زاوية ثانية.",
           "3": "مو هذا الهدف."
         }
-      }
+      },
+      "key": [
+        "preferred over AP"
+      ]
     },
     "img-8-q013": {
       "translation": {
@@ -3838,7 +4483,11 @@
           "2": "هاي للـ lateral.",
           "3": "هاي للقطني."
         }
-      }
+      },
+      "key": [
+        "Sacrum AP",
+        "centering point"
+      ]
     },
     "img-8-q014": {
       "translation": {
@@ -3858,7 +4507,10 @@
           "2": "هذا ورا الأذن.",
           "3": "هذا بالرقبة."
         }
-      }
+      },
+      "key": [
+        "Palpable landmark"
+      ]
     },
     "img-8-q015": {
       "translation": {
@@ -3878,7 +4530,10 @@
           "2": "الـ lateral: 80 kVp و 30–40 mAs.",
           "3": "القطني lateral: 60–80 mAs."
         }
-      }
+      },
+      "key": [
+        "70–80 kVp and 20–30 mAs"
+      ]
     },
     "img-8-q016": {
       "translation": {
@@ -3898,7 +4553,10 @@
           "2": "هذا Skull lateral.",
           "3": "هذا SMV."
         }
-      }
+      },
+      "key": [
+        "AP sacrum"
+      ]
     },
     "img-8-q017": {
       "translation": {
@@ -3918,7 +4576,10 @@
           "2": "العمودي يقصره أكثر.",
           "3": "ما يعالج التقصير."
         }
-      }
+      },
+      "key": [
+        "foreshortened on AP"
+      ]
     },
     "img-8-q018": {
       "translation": {
@@ -3938,7 +4599,10 @@
           "2": "الاتجاه غلط للعجز.",
           "3": "الـ lateral إسقاط ثاني وما يصلح الـ AP."
         }
-      }
+      },
+      "key": [
+        "foreshortened on AP axial"
+      ]
     },
     "img-8-q019": {
       "translation": {
@@ -3958,7 +4622,10 @@
           "2": "هذا للـ lateral.",
           "3": "مو على الوقوف."
         }
-      }
+      },
+      "key": [
+        "AP Axial Coccyx"
+      ]
     },
     "img-8-q020": {
       "translation": {
@@ -3978,7 +4645,10 @@
           "2": "العمودي يخلي العانة تغطيه.",
           "3": "مو لهذا الإسقاط."
         }
-      }
+      },
+      "key": [
+        "AP Axial Coccyx"
+      ]
     },
     "img-8-q021": {
       "translation": {
@@ -3998,7 +4668,10 @@
           "2": "أكو سبب واضح.",
           "3": "العجز 15° cephalad."
         }
-      }
+      },
+      "key": [
+        "10° caudal"
+      ]
     },
     "img-8-q022": {
       "translation": {
@@ -4018,7 +4691,10 @@
           "2": "الرقم صح والاتجاه غلط.",
           "3": "الاتجاه صح والرقم غلط."
         }
-      }
+      },
+      "key": [
+        "2 inches above symphysis pubis"
+      ]
     },
     "img-8-q023": {
       "translation": {
@@ -4038,7 +4714,10 @@
           "2": "هذا الـ lateral.",
           "3": "قليل، قريب لعظم الأنف."
         }
-      }
+      },
+      "key": [
+        "coccyx AP"
+      ]
     },
     "img-8-q024": {
       "translation": {
@@ -4058,7 +4737,10 @@
           "2": "المسافة نفسها 100 سم.",
           "3": "أكو سبب، هو السمك."
         }
-      }
+      },
+      "key": [
+        "lower mAs"
+      ]
     },
     "img-8-q025": {
       "translation": {
@@ -4078,7 +4760,10 @@
           "2": "مو منطقتها.",
           "3": "ما إلها علاقة."
         }
-      }
+      },
+      "key": [
+        "AP coccyx"
+      ]
     },
     "img-8-q026": {
       "translation": {
@@ -4098,7 +4783,10 @@
           "2": "هذا بمقدمة الحوض.",
           "3": "هذا بالفقرات العادية."
         }
-      }
+      },
+      "key": [
+        "small bony projection"
+      ]
     },
     "img-8-q027": {
       "translation": {
@@ -4118,7 +4806,10 @@
           "2": "مو للـ lateral.",
           "3": "هذا إسقاط ثاني."
         }
-      }
+      },
+      "key": [
+        "Lateral Sacrum/Coccyx"
+      ]
     },
     "img-8-q028": {
       "translation": {
@@ -4138,7 +4829,10 @@
           "2": "ما إلها علاقة بالزاوية.",
           "3": "مو بديل للمستقبل."
         }
-      }
+      },
+      "key": [
+        "pad between the knees"
+      ]
     },
     "img-8-q029": {
       "translation": {
@@ -4158,7 +4852,10 @@
           "2": "مو وضعية معتمدة.",
           "3": "هذا للعنق."
         }
-      }
+      },
+      "key": [
+        "patient position"
+      ]
     },
     "img-8-q030": {
       "translation": {
@@ -4178,7 +4875,10 @@
           "2": "هذا الـ sacrum AP.",
           "3": "هذا الـ coccyx AP."
         }
-      }
+      },
+      "key": [
+        "Lateral Sacrum"
+      ]
     },
     "img-8-q031": {
       "translation": {
@@ -4198,7 +4898,11 @@
           "2": "هذا الـ sacrum AP.",
           "3": "هذا الـ coccyx AP."
         }
-      }
+      },
+      "key": [
+        "cannot turn",
+        "supine"
+      ]
     },
     "img-8-q032": {
       "translation": {
@@ -4218,7 +4922,10 @@
           "2": "هاي للـ sacrum AP.",
           "3": "هاي للقطني lateral."
         }
-      }
+      },
+      "key": [
+        "centering point"
+      ]
     },
     "img-8-q033": {
       "translation": {
@@ -4238,7 +4945,10 @@
           "2": "هذا 15 mAs.",
           "3": "هذا 40–60 mAs."
         }
-      }
+      },
+      "key": [
+        "80 kVp and 30–40 mAs"
+      ]
     },
     "img-8-q034": {
       "translation": {
@@ -4258,7 +4968,10 @@
           "2": "المسافة ثابتة 100 سم.",
           "3": "أكو سبب، هو السمك."
         }
-      }
+      },
+      "key": [
+        "higher mAs"
+      ]
     },
     "img-8-q035": {
       "translation": {
@@ -4278,7 +4991,10 @@
           "2": "ما إلها علاقة.",
           "3": "ما إله علاقة."
         }
-      }
+      },
+      "key": [
+        "Lateral sacrum"
+      ]
     },
     "img-8-q036": {
       "translation": {
@@ -4298,7 +5014,10 @@
           "1": "صح بس ناقص، الأجنحة هم.",
           "2": "صح بس ناقص، الثلمتين هم."
         }
-      }
+      },
+      "key": [
+        "correct positioning"
+      ]
     },
     "img-8-q037": {
       "translation": {
@@ -4318,7 +5037,10 @@
           "2": "هاي sacrococcygeal.",
           "3": "هاي أعلى القطنية."
         }
-      }
+      },
+      "key": [
+        "L5–S1"
+      ]
     },
     "img-8-q038": {
       "translation": {
@@ -4338,7 +5060,10 @@
           "2": "هاي للأسنان والفك.",
           "3": "ما تفيد بتفاصيل هاي المنطقة."
         }
-      }
+      },
+      "key": [
+        "evaluated further"
+      ]
     },
     "img-8-q039": {
       "translation": {
@@ -4358,7 +5083,10 @@
           "2": "هاي حدود الجمجمة.",
           "3": "هاي قيم مو إلها."
         }
-      }
+      },
+      "key": [
+        "SID, IR size, and collimation"
+      ]
     },
     "img-8-q040": {
       "translation": {
@@ -4378,7 +5106,10 @@
           "2": "ماكو شكل X.",
           "3": "ماكو شكل V والطول قليل."
         }
-      }
+      },
+      "key": [
+        "sacrum images"
+      ]
     },
     "img-8-q041": {
       "translation": {
@@ -4398,7 +5129,10 @@
           "2": "أكو فرق واضح.",
           "3": "الاثنين 5 قطع."
         }
-      }
+      },
+      "key": [
+        "male and female"
+      ]
     },
     "img-8-q042": {
       "translation": {
@@ -4418,7 +5152,10 @@
           "2": "الـ oblique مو كافي.",
           "3": "العجز بيه مقصّر وتغطيه الأمعاء."
         }
-      }
+      },
+      "key": [
+        "sacral fracture"
+      ]
     }
   }
 }
